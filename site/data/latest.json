@@ -1,5 +1,5 @@
 {
-  "update_date": "2026-11-30 15:10:19",
+  "update_date": "2026-11-30 15:15:18",
   "market": {
     "market_score": 89.7,
     "market_status": "强势",
@@ -1268,9 +1268,9 @@
       "name": "航锦科技",
       "first_time": "10:11",
       "first_price": 9.59,
-      "hits": 17,
+      "hits": 18,
       "max_price": 9.71,
-      "last_time": "15:10",
+      "last_time": "15:15",
       "in_list": true,
       "tag": "谨慎",
       "cur_price": 9.68,
@@ -1718,9 +1718,9 @@
       "name": "国盛证券",
       "first_time": "10:26",
       "first_price": 10.25,
-      "hits": 14,
+      "hits": 15,
       "max_price": 10.67,
-      "last_time": "15:10",
+      "last_time": "15:15",
       "in_list": true,
       "tag": "重点关注",
       "cur_price": 10.32,
@@ -2243,9 +2243,9 @@
       "name": "国风新材",
       "first_time": "11:26",
       "first_price": 8.12,
-      "hits": 25,
+      "hits": 26,
       "max_price": 8.18,
-      "last_time": "15:10",
+      "last_time": "15:15",
       "in_list": true,
       "tag": "重点关注",
       "cur_price": 8.16,
@@ -2258,9 +2258,9 @@
       "name": "中国长城",
       "first_time": "11:30",
       "first_price": 12.35,
-      "hits": 30,
+      "hits": 31,
       "max_price": 12.44,
-      "last_time": "15:10",
+      "last_time": "15:15",
       "in_list": true,
       "tag": "谨慎",
       "cur_price": 12.39,
@@ -2317,9 +2317,9 @@
       "name": "中科金财",
       "first_time": "13:10",
       "first_price": 13.86,
-      "hits": 24,
+      "hits": 25,
       "max_price": 13.87,
-      "last_time": "15:10",
+      "last_time": "15:15",
       "in_list": true,
       "tag": "观察",
       "cur_price": 13.82,
@@ -2377,9 +2377,9 @@
       "name": "惠科股份",
       "first_time": "13:40",
       "first_price": 15.3,
-      "hits": 18,
+      "hits": 19,
       "max_price": 15.6,
-      "last_time": "15:10",
+      "last_time": "15:15",
       "in_list": true,
       "tag": "观察",
       "cur_price": 15.6,
@@ -2437,9 +2437,9 @@
       "name": "巨轮智能",
       "first_time": "13:50",
       "first_price": 4.84,
-      "hits": 17,
+      "hits": 18,
       "max_price": 4.9,
-      "last_time": "15:10",
+      "last_time": "15:15",
       "in_list": true,
       "tag": "谨慎",
       "cur_price": 4.88,
@@ -2451,9 +2451,9 @@
       "name": "泸天化",
       "first_time": "14:55",
       "first_price": 3.35,
-      "hits": 4,
+      "hits": 5,
       "max_price": 3.36,
-      "last_time": "15:10",
+      "last_time": "15:15",
       "in_list": true,
       "tag": "观察",
       "cur_price": 3.36,
@@ -2464,15 +2464,67 @@
   "sectors": {
     "ok": false,
     "errors": [
-      "东方财富: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "同花顺: AttributeError: 'NoneType' object has no attribute 'text'"
+      "东方财富: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     ],
-    "items": [],
-    "source": null
+    "items": [
+      {
+        "name": "半导体",
+        "chg": 7.56,
+        "up": 184,
+        "down": 6,
+        "leader": "华海诚科",
+        "leader_chg": 20.0,
+        "leader_price": 94.02,
+        "net_inflow": 5152000000.0
+      },
+      {
+        "name": "自动化设备",
+        "chg": 7.4,
+        "up": 99,
+        "down": 2,
+        "leader": "鼎智科技",
+        "leader_chg": 29.86,
+        "leader_price": 18.09,
+        "net_inflow": 2607000000.0
+      },
+      {
+        "name": "电子化学品",
+        "chg": 7.33,
+        "up": 44,
+        "down": 0,
+        "leader": "菲沃泰",
+        "leader_chg": 17.77,
+        "leader_price": 21.67,
+        "net_inflow": -661000000.0
+      },
+      {
+        "name": "影视院线",
+        "chg": 6.52,
+        "up": 19,
+        "down": 0,
+        "leader": "百纳千成",
+        "leader_chg": 12.66,
+        "leader_price": 5.96,
+        "net_inflow": 926000000.0
+      },
+      {
+        "name": "通用设备",
+        "chg": 6.26,
+        "up": 249,
+        "down": 4,
+        "leader": "恒进感应",
+        "leader_chg": 30.0,
+        "leader_price": 12.22,
+        "net_inflow": 1195000000.0
+      }
+    ],
+    "source": "同花顺",
+    "flow_label": "净流入",
+    "flow_unit_guess": "亿元"
   },
   "lowamt": {
     "ok": true,
-    "updated": "2026-11-30 15:11:10",
+    "updated": "2026-11-30 15:15:47",
     "hold_days": 20,
     "k": 5,
     "calendar": "sina",
@@ -2654,7 +2706,7 @@
   },
   "obspool": {
     "ok": true,
-    "updated": "2026-11-30 15:11:10",
+    "updated": "2026-11-30 15:15:48",
     "min_amt": 50000000.0,
     "as_of": "2026-11-27",
     "pool": 52,
@@ -3257,7 +3309,7 @@
     ]
   },
   "potential_live": {
-    "updated": "2026-11-30 15:11:10",
+    "updated": "2026-11-30 15:15:48",
     "items": {
       "600929": {
         "zdf": 1.58,
@@ -3564,9 +3616,9 @@
   "sentiment": {
     "ok": true,
     "errors": [],
-    "zt_count": 225,
+    "zt_count": 226,
     "max_lianban": 5,
-    "first_board": 79,
+    "first_board": 80,
     "lianban_count": 146,
     "lianban_dist": [
       {
@@ -3676,26 +3728,26 @@
         "opens": 1
       },
       {
-        "code": "002261",
-        "name": "拓维信息",
+        "code": "002298",
+        "name": "中电鑫龙",
         "boards": 3,
-        "industry": "软件开发",
-        "first_seal": "092500",
-        "opens": 0
+        "industry": "电网设备",
+        "first_seal": "093236",
+        "opens": 2
       }
     ],
-    "zb_count": 35,
-    "zb_rate": 13.5,
+    "zb_count": 34,
+    "zb_rate": 13.1,
     "prev_zt_count": 417,
     "prev_zt_avg_chg": 8.73,
     "prev_zt_up_ratio": 98.3,
     "prev_lianban_avg_chg": 6.64
   },
   "health": {
-    "run_started": "15:10:01",
-    "compute_seconds": 70.1,
-    "prev_duration": 64.3,
-    "runs_ok_today": 58,
+    "run_started": "15:15:01",
+    "compute_seconds": 47.6,
+    "prev_duration": 73.2,
+    "runs_ok_today": 59,
     "runs_fail_today": 1,
     "last_error": {
       "time": "14:30",
