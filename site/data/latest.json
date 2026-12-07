@@ -1,25 +1,25 @@
 {
-  "update_date": "2026-12-07 09:56:10",
+  "update_date": "2026-12-07 10:01:04",
   "market": {
-    "market_score": 50.7,
-    "market_status": "震荡",
-    "suggested_position": "3~5成",
-    "up_count": 2681,
-    "down_count": 2602,
-    "limit_up_count": 43,
-    "limit_down_count": 28,
-    "total_count": 5577
+    "market_score": 72.1,
+    "market_status": "强势",
+    "suggested_position": "6~8成",
+    "up_count": 3909,
+    "down_count": 1444,
+    "limit_up_count": 55,
+    "limit_down_count": 24,
+    "total_count": 5572
   },
   "fallback_status": {
-    "used_tier": 0,
-    "tier_name": "标准模式",
-    "target_count": 9,
-    "actual_count": 9,
-    "fallback_note": "市场状态「震荡」目标选出 9 只,经 Tier0(标准模式) 筛选后实际选出 9 只。"
+    "used_tier": 2,
+    "tier_name": "极度缩量防御模式",
+    "target_count": 15,
+    "actual_count": 15,
+    "fallback_note": "市场状态「强势」目标选出 15 只,经 Tier2(极度缩量防御模式) 筛选后实际选出 15 只。 已触发降级,当前盘面偏冷/缩量。"
   },
   "risk": {
     "top_industry": "医药生物",
-    "top_industry_share": 0.22,
+    "top_industry_share": 0.2,
     "industry_concentration_warning": false,
     "market_risk_warning": false,
     "suggest_reduce_position": false,
@@ -27,227 +27,377 @@
   },
   "stocks": [
     {
-      "代码": "sz002668",
-      "名称": "TCL智家",
-      "最新价": 9.79,
-      "涨跌幅": 3.6,
-      "换手率": 0.86,
-      "预估全天换手率": 8.21083368731006,
-      "量比": 7.49,
-      "振幅": 4.23,
-      "行业": "家用电器",
-      "行业相对强度": 2.4253658536585365,
-      "成交额": 857554746.2723136,
-      "当前成交额": 89820000.0,
-      "流通市值": 106.13,
-      "ma_aligned": true,
-      "volume_spike": false,
-      "breakout": true,
-      "距20日新高比例": 1.0,
-      "距60日高点回撤": -0.018691588785046842,
-      "连跌天数": 0,
-      "score": 63.7,
-      "建议仓位": 10.0,
-      "操作建议": "重点关注",
-      "超跌弱势": false
-    },
-    {
-      "代码": "sh600132",
-      "名称": "重庆啤酒",
-      "最新价": 43.45,
-      "涨跌幅": 5.05,
-      "换手率": 0.84,
-      "预估全天换手率": 8.019884066674942,
-      "量比": 8.31,
-      "振幅": 5.78,
-      "行业": "非白酒",
-      "行业相对强度": 2.091428571428571,
-      "成交额": 1664794267.5072737,
-      "当前成交额": 174370000.0,
-      "流通市值": 210.29,
-      "ma_aligned": true,
-      "volume_spike": false,
-      "breakout": true,
-      "距20日新高比例": 1.0,
-      "距60日高点回撤": -0.009341317365269441,
-      "连跌天数": 1,
-      "score": 61.9,
-      "建议仓位": 9.4,
-      "操作建议": "重点关注",
-      "超跌弱势": false
-    },
-    {
-      "代码": "sh603233",
-      "名称": "大参林",
-      "最新价": 22.81,
-      "涨跌幅": 3.73,
-      "换手率": 0.7,
-      "预估全天换手率": 6.683236722229119,
-      "量比": 6.02,
-      "振幅": 5.55,
+      "代码": "sh603883",
+      "名称": "老百姓",
+      "最新价": 15.69,
+      "涨跌幅": 5.3,
+      "换手率": 1.76,
+      "预估全天换手率": 14.016957100130501,
+      "量比": 9.59,
+      "振幅": 6.44,
       "行业": "医药生物",
-      "行业相对强度": 2.732971887550201,
-      "成交额": 1761414775.548643,
-      "当前成交额": 184490000.0,
-      "流通市值": 269.22,
+      "行业相对强度": 4.153951612903225,
+      "成交额": 1646196041.248281,
+      "当前成交额": 206700000.0,
+      "流通市值": 119.07,
       "ma_aligned": true,
       "volume_spike": false,
       "breakout": true,
-      "距20日新高比例": 1.0,
-      "距60日高点回撤": -0.007671480144404441,
-      "连跌天数": 0,
-      "score": 57.3,
-      "建议仓位": 8.8,
+      "距20日新高比例": 0.9946595460614153,
+      "距60日高点回撤": -0.031209362808842678,
+      "连跌天数": 1,
+      "score": 95.3,
+      "建议仓位": 20.0,
       "操作建议": "重点关注",
+      "超跌弱势": false
+    },
+    {
+      "代码": "sh600570",
+      "名称": "恒生电子",
+      "最新价": 22.39,
+      "涨跌幅": 4.24,
+      "换手率": 1.61,
+      "预估全天换手率": 12.822330074551198,
+      "量比": 5.83,
+      "振幅": 4.05,
+      "行业": "计算机",
+      "行业相对强度": 3.6201503759398497,
+      "成交额": 5406404066.961699,
+      "当前成交额": 678840000.0,
+      "流通市值": 424.66,
+      "ma_aligned": false,
+      "volume_spike": true,
+      "breakout": true,
+      "距20日新高比例": 1.0,
+      "距60日高点回撤": -0.04745011086474504,
+      "连跌天数": 0,
+      "score": 57.6,
+      "建议仓位": 19.3,
+      "操作建议": "重点关注",
+      "超跌弱势": false
+    },
+    {
+      "代码": "sh601778",
+      "名称": "晶科科技",
+      "最新价": 2.84,
+      "涨跌幅": 5.58,
+      "换手率": 1.68,
+      "预估全天换手率": 13.379822686488206,
+      "量比": 6.43,
+      "振幅": 6.32,
+      "行业": "光伏发电",
+      "行业相对强度": 4.5600000000000005,
+      "成交额": 1387360185.7060986,
+      "当前成交额": 174200000.0,
+      "流通市值": 105.73,
+      "ma_aligned": false,
+      "volume_spike": false,
+      "breakout": false,
+      "距20日新高比例": 0.8151515151515152,
+      "距60日高点回撤": -0.3049095607235143,
+      "连跌天数": 2,
+      "score": 56.3,
+      "建议仓位": 18.6,
+      "操作建议": "重点关注",
+      "超跌弱势": false
+    },
+    {
+      "代码": "sz002638",
+      "名称": "勤上股份",
+      "最新价": 4.59,
+      "涨跌幅": 2.23,
+      "换手率": 1.08,
+      "预估全天换手率": 8.601314584170991,
+      "量比": 2.7,
+      "振幅": 4.9,
+      "行业": "照明设备Ⅲ",
+      "行业相对强度": 1.7442857142857142,
+      "成交额": 525317324.04807264,
+      "当前成交额": 65960000.0,
+      "流通市值": 62.09,
+      "ma_aligned": true,
+      "volume_spike": false,
+      "breakout": true,
+      "距20日新高比例": 0.9889867841409692,
+      "距60日高点回撤": -0.12815533980582527,
+      "连跌天数": 1,
+      "score": 56.0,
+      "建议仓位": 17.9,
+      "操作建议": "重点关注",
+      "超跌弱势": false
+    },
+    {
+      "代码": "sz002568",
+      "名称": "百润股份",
+      "最新价": 18.35,
+      "涨跌幅": 6.69,
+      "换手率": 1.28,
+      "预估全天换手率": 10.194150618276728,
+      "量比": 7.05,
+      "振幅": 7.5,
+      "行业": "其他酒类",
+      "行业相对强度": 4.002000000000001,
+      "成交额": 1385767349.6719928,
+      "当前成交额": 174000000.0,
+      "流通市值": 139.29,
+      "ma_aligned": false,
+      "volume_spike": false,
+      "breakout": true,
+      "距20日新高比例": 0.9936452917388793,
+      "距60日高点回撤": -0.13524384112619414,
+      "连跌天数": 0,
+      "score": 53.8,
+      "建议仓位": 17.1,
+      "操作建议": "重点关注",
+      "超跌弱势": false
+    },
+    {
+      "代码": "sh603893",
+      "名称": "瑞芯微",
+      "最新价": 232.98,
+      "涨跌幅": 3.64,
+      "换手率": 1.85,
+      "预估全天换手率": 14.733733315478085,
+      "量比": 2.61,
+      "振幅": 5.82,
+      "行业": "半导体",
+      "行业相对强度": 3.028365384615385,
+      "成交额": 14339028546.226683,
+      "当前成交额": 1800440000.0,
+      "流通市值": 986.32,
+      "ma_aligned": true,
+      "volume_spike": false,
+      "breakout": false,
+      "距20日新高比例": 0.956555040211055,
+      "距60日高点回撤": -0.08049738219895275,
+      "连跌天数": 1,
+      "score": 52.4,
+      "建议仓位": 16.4,
+      "操作建议": "观察",
       "超跌弱势": false
     },
     {
       "代码": "sz002727",
       "名称": "一心堂",
-      "最新价": 13.8,
-      "涨跌幅": 5.18,
-      "换手率": 1.35,
-      "预估全天换手率": 12.889099392870445,
-      "量比": 3.59,
-      "振幅": 5.72,
+      "最新价": 13.74,
+      "涨跌幅": 4.73,
+      "换手率": 1.58,
+      "预估全天换手率": 12.583404669435337,
+      "量比": 3.64,
+      "振幅": 6.17,
       "行业": "医药生物",
-      "行业相对强度": 4.182971887550201,
-      "成交额": 691237626.699126,
-      "当前成交额": 72400000.0,
-      "流通市值": 54.85,
+      "行业相对强度": 3.583951612903226,
+      "成交额": 676477463.6847073,
+      "当前成交额": 84940000.0,
+      "流通市值": 54.61,
       "ma_aligned": true,
       "volume_spike": false,
       "breakout": false,
       "距20日新高比例": 0.9548762736535662,
       "距60日高点回撤": -0.07082152974504252,
       "连跌天数": 3,
-      "score": 57.1,
-      "建议仓位": 8.1,
+      "score": 50.6,
+      "建议仓位": 15.7,
       "操作建议": "观察",
       "超跌弱势": false
     },
     {
-      "代码": "sz002043",
-      "名称": "兔 宝 宝",
-      "最新价": 13.43,
-      "涨跌幅": 3.71,
-      "换手率": 0.82,
-      "预估全天换手率": 7.828934446039825,
-      "量比": 6.67,
-      "振幅": 6.1,
-      "行业": "其他建材Ⅲ",
-      "行业相对强度": 2.091875,
-      "成交额": 846479668.2754767,
-      "当前成交额": 88660000.0,
-      "流通市值": 108.26,
-      "ma_aligned": true,
+      "代码": "sz003010",
+      "名称": "若羽臣",
+      "最新价": 28.4,
+      "涨跌幅": 6.57,
+      "换手率": 1.36,
+      "预估全天换手率": 10.831285031919025,
+      "量比": 4.39,
+      "振幅": 7.43,
+      "行业": "电商服务",
+      "行业相对强度": 4.485,
+      "成交额": 670663612.1602213,
+      "当前成交额": 84210000.0,
+      "流通市值": 64.22,
+      "ma_aligned": false,
       "volume_spike": false,
-      "breakout": true,
-      "距20日新高比例": 0.9946236559139785,
-      "距60日高点回撤": -0.05128205128205132,
+      "breakout": false,
+      "距20日新高比例": 0.9373900809004572,
+      "距60日高点回撤": -0.18201350521792514,
       "连跌天数": 0,
-      "score": 56.6,
-      "建议仓位": 7.5,
+      "score": 50.1,
+      "建议仓位": 15.0,
       "操作建议": "观察",
       "超跌弱势": false
     },
     {
-      "代码": "sz002690",
-      "名称": "美亚光电",
-      "最新价": 18.69,
-      "涨跌幅": 2.81,
-      "换手率": 0.73,
-      "预估全天换手率": 6.969661153181796,
-      "量比": 3.47,
-      "振幅": 3.14,
-      "行业": "其他专用设备",
-      "行业相对强度": 3.1393333333333335,
-      "成交额": 547070663.1196122,
-      "当前成交额": 57300000.0,
-      "流通市值": 79.81,
-      "ma_aligned": true,
+      "代码": "sz000426",
+      "名称": "兴业银锡",
+      "最新价": 21.34,
+      "涨跌幅": 4.1,
+      "换手率": 1.83,
+      "预估全天换手率": 14.57444971206751,
+      "量比": 3.0,
+      "振幅": 3.22,
+      "行业": "有色金属",
+      "行业相对强度": 2.3260975609756094,
+      "成交额": 5497673571.715958,
+      "当前成交额": 690300000.0,
+      "流通市值": 378.82,
+      "ma_aligned": false,
       "volume_spike": false,
-      "breakout": true,
-      "距20日新高比例": 1.0,
-      "距60日高点回撤": -0.008183306055646433,
-      "连跌天数": 0,
-      "score": 55.8,
-      "建议仓位": 6.9,
+      "breakout": false,
+      "距20日新高比例": 0.8232931726907631,
+      "距60日高点回撤": -0.48698698698698695,
+      "连跌天数": 1,
+      "score": 43.9,
+      "建议仓位": 14.3,
+      "操作建议": "观察",
+      "超跌弱势": true
+    },
+    {
+      "代码": "sz002728",
+      "名称": "特一药业",
+      "最新价": 8.13,
+      "涨跌幅": 3.83,
+      "换手率": 1.8,
+      "预估全天换手率": 14.33552430695165,
+      "量比": 2.08,
+      "振幅": 6.13,
+      "行业": "医药生物",
+      "行业相对强度": 2.6839516129032255,
+      "成交额": 577323420.561625,
+      "当前成交额": 72490000.0,
+      "流通市值": 40.76,
+      "ma_aligned": false,
+      "volume_spike": false,
+      "breakout": false,
+      "距20日新高比例": 0.8392282958199357,
+      "距60日高点回撤": -0.26132075471698113,
+      "连跌天数": 2,
+      "score": 43.7,
+      "建议仓位": 13.6,
       "操作建议": "观察",
       "超跌弱势": false
     },
     {
-      "代码": "sz002011",
-      "名称": "盾安环境",
-      "最新价": 12.85,
-      "涨跌幅": 2.64,
-      "换手率": 1.03,
-      "预估全天换手率": 9.833905462708561,
-      "量比": 2.92,
-      "振幅": 4.15,
-      "行业": "家电零部件Ⅱ",
-      "行业相对强度": 1.9888235294117647,
-      "成交额": 1339893487.996621,
-      "当前成交额": 140340000.0,
-      "流通市值": 136.4,
-      "ma_aligned": true,
+      "代码": "sz002623",
+      "名称": "亚玛顿",
+      "最新价": 18.09,
+      "涨跌幅": 5.11,
+      "换手率": 1.74,
+      "预估全天换手率": 13.857673496719928,
+      "量比": 1.84,
+      "振幅": 7.5,
+      "行业": "光伏设备",
+      "行业相对强度": 4.7283333333333335,
+      "成交额": 469408779.25096124,
+      "当前成交额": 58940000.0,
+      "流通市值": 34.85,
+      "ma_aligned": false,
       "volume_spike": false,
-      "breakout": true,
-      "距20日新高比例": 1.0,
-      "距60日高点回撤": -0.16421895861148206,
-      "连跌天数": 0,
-      "score": 54.6,
-      "建议仓位": 6.2,
+      "breakout": false,
+      "距20日新高比例": 0.6556190476190477,
+      "距60日高点回撤": -0.36235642830678017,
+      "连跌天数": 2,
+      "score": 42.5,
+      "建议仓位": 12.9,
       "操作建议": "谨慎",
       "超跌弱势": false
     },
     {
+      "代码": "sz002955",
+      "名称": "鸿合科技",
+      "最新价": 27.66,
+      "涨跌幅": 4.54,
+      "换手率": 1.15,
+      "预估全天换手率": 9.158807196107997,
+      "量比": 4.31,
+      "振幅": 6.99,
+      "行业": "电子",
+      "行业相对强度": 3.5218,
+      "成交额": 511459650.55135274,
+      "当前成交额": 64220000.0,
+      "流通市值": 56.88,
+      "ma_aligned": false,
+      "volume_spike": false,
+      "breakout": false,
+      "距20日新高比例": 0.9649890590809628,
+      "距60日高点回撤": -0.3493975903614458,
+      "连跌天数": 2,
+      "score": 42.2,
+      "建议仓位": 12.1,
+      "操作建议": "谨慎",
+      "超跌弱势": false
+    },
+    {
+      "代码": "sh603600",
+      "名称": "永艺股份",
+      "最新价": 11.42,
+      "涨跌幅": 2.88,
+      "换手率": 1.54,
+      "预估全天换手率": 12.264837462614189,
+      "量比": 6.15,
+      "振幅": 3.78,
+      "行业": "轻工制造",
+      "行业相对强度": 0.7168888888888887,
+      "成交额": 459931404.84803206,
+      "当前成交额": 57750000.0,
+      "流通市值": 37.74,
+      "ma_aligned": false,
+      "volume_spike": false,
+      "breakout": false,
+      "距20日新高比例": 0.9188741721854304,
+      "距60日高点回撤": -0.10121457489878538,
+      "连跌天数": 1,
+      "score": 40.7,
+      "建议仓位": 11.4,
+      "操作建议": "谨慎",
+      "超跌弱势": false
+    },
+    {
+      "代码": "sh600961",
+      "名称": "株冶集团",
+      "最新价": 16.13,
+      "涨跌幅": 5.22,
+      "换手率": 1.35,
+      "预估全天换手率": 10.751643230213737,
+      "量比": 3.98,
+      "振幅": 4.5,
+      "行业": "有色金属",
+      "行业相对强度": 3.4460975609756095,
+      "成交额": 1830646453.9977257,
+      "当前成交额": 229860000.0,
+      "流通市值": 173.05,
+      "ma_aligned": false,
+      "volume_spike": false,
+      "breakout": false,
+      "距20日新高比例": 0.8395399780941949,
+      "距60日高点回撤": -0.43389955686853765,
+      "连跌天数": 1,
+      "score": 40.4,
+      "建议仓位": 10.7,
+      "操作建议": "谨慎",
+      "超跌弱势": true
+    },
+    {
       "代码": "sh600189",
       "名称": "泉阳泉",
-      "最新价": 9.04,
-      "涨跌幅": 3.79,
-      "换手率": 1.35,
-      "预估全天换手率": 12.889099392870445,
-      "量比": 2.77,
+      "最新价": 8.99,
+      "涨跌幅": 3.21,
+      "换手率": 1.56,
+      "预估全天换手率": 12.424121066024764,
+      "量比": 2.68,
       "振幅": 4.36,
       "行业": "食品饮料",
-      "行业相对强度": 2.6082,
-      "成交额": 818696498.473067,
-      "当前成交额": 85750000.0,
-      "流通市值": 64.65,
+      "行业相对强度": 1.801,
+      "成交额": 790524523.7266781,
+      "当前成交额": 99260000.0,
+      "流通市值": 64.3,
       "ma_aligned": true,
       "volume_spike": false,
       "breakout": false,
       "距20日新高比例": 0.9426406926406927,
       "距60日高点回撤": -0.17830188679245274,
       "连跌天数": 2,
-      "score": 39.3,
-      "建议仓位": 5.6,
-      "操作建议": "谨慎",
-      "超跌弱势": false
-    },
-    {
-      "代码": "sh600988",
-      "名称": "赤峰黄金",
-      "最新价": 37.75,
-      "涨跌幅": 3.99,
-      "换手率": 1.09,
-      "预估全天换手率": 10.406754324613916,
-      "量比": 3.68,
-      "振幅": 3.0,
-      "行业": "有色金属",
-      "行业相对强度": 3.0082926829268297,
-      "成交额": 6514341782.777357,
-      "当前成交额": 682310000.0,
-      "流通市值": 628.13,
-      "ma_aligned": true,
-      "volume_spike": false,
-      "breakout": false,
-      "距20日新高比例": 0.9236641221374046,
-      "距60日高点回撤": -0.23787528868360286,
-      "连跌天数": 1,
-      "score": 33.7,
-      "建议仓位": 5.0,
+      "score": 40.1,
+      "建议仓位": 10.0,
       "操作建议": "谨慎",
       "超跌弱势": false
     }
@@ -263,8 +413,8 @@
       "last_time": "09:10",
       "in_list": false,
       "tag": "谨慎",
-      "cur_price": 18.4,
-      "chg_since_first": 4.07,
+      "cur_price": 18.59,
+      "chg_since_first": 5.15,
       "max_since_first": 5.43,
       "left_time": "09:15"
     },
@@ -278,8 +428,8 @@
       "last_time": "09:10",
       "in_list": false,
       "tag": "重点关注",
-      "cur_price": 13.21,
-      "chg_since_first": -4.9,
+      "cur_price": 13.33,
+      "chg_since_first": -4.03,
       "max_since_first": 0.72,
       "left_time": "09:15"
     },
@@ -293,8 +443,8 @@
       "last_time": "09:10",
       "in_list": false,
       "tag": "谨慎",
-      "cur_price": 49.22,
-      "chg_since_first": -3.74,
+      "cur_price": 49.9,
+      "chg_since_first": -2.41,
       "max_since_first": 0.72,
       "left_time": "09:15"
     },
@@ -308,8 +458,8 @@
       "last_time": "09:10",
       "in_list": false,
       "tag": "观察",
-      "cur_price": 10.85,
-      "chg_since_first": 0.46,
+      "cur_price": 10.97,
+      "chg_since_first": 1.57,
       "max_since_first": 1.57,
       "left_time": "09:15"
     },
@@ -323,8 +473,8 @@
       "last_time": "09:30",
       "in_list": false,
       "tag": "重点关注",
-      "cur_price": 5.3,
-      "chg_since_first": -3.99,
+      "cur_price": 5.36,
+      "chg_since_first": -2.9,
       "max_since_first": 0.0,
       "left_time": "09:35"
     },
@@ -338,8 +488,8 @@
       "last_time": "09:35",
       "in_list": false,
       "tag": "重点关注",
-      "cur_price": 10.02,
-      "chg_since_first": 0.2,
+      "cur_price": 10.09,
+      "chg_since_first": 0.9,
       "max_since_first": 1.3,
       "left_time": "09:40"
     },
@@ -353,8 +503,8 @@
       "last_time": "09:35",
       "in_list": false,
       "tag": "谨慎",
-      "cur_price": 15.1,
-      "chg_since_first": -2.52,
+      "cur_price": 15.17,
+      "chg_since_first": -2.07,
       "max_since_first": 0.0,
       "left_time": "09:40"
     },
@@ -363,14 +513,14 @@
       "name": "株冶集团",
       "first_time": "09:35",
       "first_price": 15.78,
-      "hits": 1,
-      "max_price": 15.9,
-      "last_time": "09:35",
-      "in_list": false,
+      "hits": 2,
+      "max_price": 16.13,
+      "last_time": "10:01",
+      "in_list": true,
       "tag": "谨慎",
-      "cur_price": 15.8,
-      "chg_since_first": 0.13,
-      "max_since_first": 0.76,
+      "cur_price": 16.13,
+      "chg_since_first": 2.22,
+      "max_since_first": 2.22,
       "left_time": "09:40"
     },
     {
@@ -378,14 +528,14 @@
       "name": "晶科科技",
       "first_time": "09:35",
       "first_price": 2.81,
-      "hits": 1,
-      "max_price": 2.81,
-      "last_time": "09:35",
-      "in_list": false,
+      "hits": 2,
+      "max_price": 2.84,
+      "last_time": "10:01",
+      "in_list": true,
       "tag": "重点关注",
-      "cur_price": 2.78,
-      "chg_since_first": -1.07,
-      "max_since_first": 0.0,
+      "cur_price": 2.84,
+      "chg_since_first": 1.07,
+      "max_since_first": 1.07,
       "left_time": "09:40"
     },
     {
@@ -398,8 +548,8 @@
       "last_time": "09:35",
       "in_list": false,
       "tag": "重点关注",
-      "cur_price": 14.35,
-      "chg_since_first": 2.87,
+      "cur_price": 14.33,
+      "chg_since_first": 2.72,
       "max_since_first": 2.87,
       "left_time": "09:40"
     },
@@ -408,14 +558,14 @@
       "name": "瑞芯微",
       "first_time": "09:35",
       "first_price": 230.03,
-      "hits": 1,
-      "max_price": 232.32,
-      "last_time": "09:35",
-      "in_list": false,
+      "hits": 2,
+      "max_price": 232.98,
+      "last_time": "10:01",
+      "in_list": true,
       "tag": "观察",
-      "cur_price": 230.19,
-      "chg_since_first": 0.07,
-      "max_since_first": 1.0,
+      "cur_price": 232.98,
+      "chg_since_first": 1.28,
+      "max_since_first": 1.28,
       "left_time": "09:40"
     },
     {
@@ -428,8 +578,8 @@
       "last_time": "09:35",
       "in_list": false,
       "tag": "谨慎",
-      "cur_price": 10.84,
-      "chg_since_first": 4.94,
+      "cur_price": 10.8,
+      "chg_since_first": 4.55,
       "max_since_first": 4.94,
       "left_time": "09:40"
     },
@@ -443,8 +593,8 @@
       "last_time": "09:35",
       "in_list": false,
       "tag": "重点关注",
-      "cur_price": 3.49,
-      "chg_since_first": 3.56,
+      "cur_price": 3.47,
+      "chg_since_first": 2.97,
       "max_since_first": 3.56,
       "left_time": "09:40"
     },
@@ -458,8 +608,8 @@
       "last_time": "09:35",
       "in_list": false,
       "tag": "谨慎",
-      "cur_price": 26.64,
-      "chg_since_first": 2.03,
+      "cur_price": 26.63,
+      "chg_since_first": 1.99,
       "max_since_first": 2.26,
       "left_time": "09:40"
     },
@@ -473,8 +623,8 @@
       "last_time": "09:35",
       "in_list": false,
       "tag": "观察",
-      "cur_price": 76.83,
-      "chg_since_first": -2.75,
+      "cur_price": 77.6,
+      "chg_since_first": -1.77,
       "max_since_first": 0.0,
       "left_time": "09:40"
     },
@@ -488,8 +638,8 @@
       "last_time": "09:35",
       "in_list": false,
       "tag": "重点关注",
-      "cur_price": 34.38,
-      "chg_since_first": -1.21,
+      "cur_price": 34.73,
+      "chg_since_first": -0.2,
       "max_since_first": 0.0,
       "left_time": "09:40"
     },
@@ -498,13 +648,13 @@
       "name": "特一药业",
       "first_time": "09:35",
       "first_price": 8.03,
-      "hits": 1,
+      "hits": 2,
       "max_price": 8.17,
-      "last_time": "09:35",
-      "in_list": false,
+      "last_time": "10:01",
+      "in_list": true,
       "tag": "观察",
-      "cur_price": 8.16,
-      "chg_since_first": 1.62,
+      "cur_price": 8.13,
+      "chg_since_first": 1.25,
       "max_since_first": 1.74,
       "left_time": "09:40"
     },
@@ -518,8 +668,8 @@
       "last_time": "09:35",
       "in_list": false,
       "tag": "观察",
-      "cur_price": 15.56,
-      "chg_since_first": -2.26,
+      "cur_price": 15.71,
+      "chg_since_first": -1.32,
       "max_since_first": 0.0,
       "left_time": "09:40"
     },
@@ -533,8 +683,8 @@
       "last_time": "09:35",
       "in_list": false,
       "tag": "观察",
-      "cur_price": 8.78,
-      "chg_since_first": -0.45,
+      "cur_price": 8.79,
+      "chg_since_first": -0.34,
       "max_since_first": 0.0,
       "left_time": "09:40"
     },
@@ -548,8 +698,8 @@
       "last_time": "09:35",
       "in_list": false,
       "tag": "谨慎",
-      "cur_price": 88.75,
-      "chg_since_first": -2.28,
+      "cur_price": 89.84,
+      "chg_since_first": -1.08,
       "max_since_first": 0.0,
       "left_time": "09:40"
     },
@@ -559,14 +709,14 @@
       "first_time": "09:40",
       "first_price": 37.8,
       "hits": 3,
-      "max_price": 37.8,
+      "max_price": 38.17,
       "last_time": "09:56",
-      "in_list": true,
+      "in_list": false,
       "tag": "谨慎",
-      "cur_price": 37.75,
-      "chg_since_first": -0.13,
-      "max_since_first": 0.0,
-      "left_time": "09:45"
+      "cur_price": 38.17,
+      "chg_since_first": 0.98,
+      "max_since_first": 0.98,
+      "left_time": "10:01"
     },
     {
       "code": "sh603105",
@@ -574,13 +724,13 @@
       "first_time": "09:40",
       "first_price": 7.99,
       "hits": 1,
-      "max_price": 8.06,
+      "max_price": 8.11,
       "last_time": "09:40",
       "in_list": false,
       "tag": "谨慎",
-      "cur_price": 8.06,
-      "chg_since_first": 0.88,
-      "max_since_first": 0.88,
+      "cur_price": 8.11,
+      "chg_since_first": 1.5,
+      "max_since_first": 1.5,
       "left_time": "09:45"
     },
     {
@@ -593,8 +743,8 @@
       "last_time": "09:40",
       "in_list": false,
       "tag": "谨慎",
-      "cur_price": 13.22,
-      "chg_since_first": -0.68,
+      "cur_price": 13.3,
+      "chg_since_first": -0.08,
       "max_since_first": 0.0,
       "left_time": "09:45"
     },
@@ -608,8 +758,8 @@
       "last_time": "09:40",
       "in_list": false,
       "tag": "谨慎",
-      "cur_price": 22.2,
-      "chg_since_first": -0.89,
+      "cur_price": 22.4,
+      "chg_since_first": 0.0,
       "max_since_first": 0.0,
       "left_time": "09:45"
     },
@@ -623,8 +773,8 @@
       "last_time": "09:40",
       "in_list": false,
       "tag": "观察",
-      "cur_price": 1.98,
-      "chg_since_first": 1.02,
+      "cur_price": 1.97,
+      "chg_since_first": 0.51,
       "max_since_first": 1.02,
       "left_time": "09:45"
     },
@@ -651,11 +801,12 @@
       "hits": 4,
       "max_price": 12.87,
       "last_time": "09:56",
-      "in_list": true,
+      "in_list": false,
       "tag": "谨慎",
       "cur_price": 12.85,
       "chg_since_first": 0.08,
-      "max_since_first": 0.23
+      "max_since_first": 0.23,
+      "left_time": "10:01"
     },
     {
       "code": "sz002049",
@@ -667,8 +818,8 @@
       "last_time": "09:40",
       "in_list": false,
       "tag": "观察",
-      "cur_price": 54.74,
-      "chg_since_first": -1.08,
+      "cur_price": 54.32,
+      "chg_since_first": -1.84,
       "max_since_first": 0.0,
       "left_time": "09:45"
     },
@@ -682,8 +833,8 @@
       "last_time": "09:40",
       "in_list": false,
       "tag": "重点关注",
-      "cur_price": 21.22,
-      "chg_since_first": 1.63,
+      "cur_price": 21.38,
+      "chg_since_first": 2.39,
       "max_since_first": 2.44,
       "left_time": "09:45"
     },
@@ -695,11 +846,12 @@
       "hits": 3,
       "max_price": 43.45,
       "last_time": "09:56",
-      "in_list": true,
+      "in_list": false,
       "tag": "重点关注",
-      "cur_price": 43.45,
-      "chg_since_first": 0.86,
-      "max_since_first": 0.86
+      "cur_price": 43.09,
+      "chg_since_first": 0.02,
+      "max_since_first": 0.86,
+      "left_time": "10:01"
     },
     {
       "code": "sz002043",
@@ -709,11 +861,12 @@
       "hits": 3,
       "max_price": 13.52,
       "last_time": "09:56",
-      "in_list": true,
+      "in_list": false,
       "tag": "观察",
-      "cur_price": 13.43,
-      "chg_since_first": -0.67,
-      "max_since_first": 0.0
+      "cur_price": 13.5,
+      "chg_since_first": -0.15,
+      "max_since_first": 0.0,
+      "left_time": "10:01"
     },
     {
       "code": "sz002668",
@@ -723,11 +876,12 @@
       "hits": 3,
       "max_price": 9.79,
       "last_time": "09:56",
-      "in_list": true,
+      "in_list": false,
       "tag": "重点关注",
-      "cur_price": 9.79,
-      "chg_since_first": 0.31,
-      "max_since_first": 0.31
+      "cur_price": 9.69,
+      "chg_since_first": -0.72,
+      "max_since_first": 0.31,
+      "left_time": "10:01"
     },
     {
       "code": "sh600770",
@@ -735,13 +889,13 @@
       "first_time": "09:51",
       "first_price": 5.46,
       "hits": 1,
-      "max_price": 5.46,
+      "max_price": 5.47,
       "last_time": "09:51",
       "in_list": false,
       "tag": "谨慎",
-      "cur_price": 5.46,
-      "chg_since_first": 0.0,
-      "max_since_first": 0.0,
+      "cur_price": 5.47,
+      "chg_since_first": 0.18,
+      "max_since_first": 0.18,
       "left_time": "09:56"
     },
     {
@@ -749,13 +903,13 @@
       "name": "老百姓",
       "first_time": "09:51",
       "first_price": 15.56,
-      "hits": 1,
+      "hits": 2,
       "max_price": 15.71,
-      "last_time": "09:51",
-      "in_list": false,
+      "last_time": "10:01",
+      "in_list": true,
       "tag": "重点关注",
-      "cur_price": 15.71,
-      "chg_since_first": 0.96,
+      "cur_price": 15.69,
+      "chg_since_first": 0.84,
       "max_since_first": 0.96,
       "left_time": "09:56"
     },
@@ -765,13 +919,13 @@
       "first_time": "09:51",
       "first_price": 24.3,
       "hits": 1,
-      "max_price": 24.3,
+      "max_price": 24.47,
       "last_time": "09:51",
       "in_list": false,
       "tag": "谨慎",
-      "cur_price": 24.3,
-      "chg_since_first": 0.0,
-      "max_since_first": 0.0,
+      "cur_price": 24.47,
+      "chg_since_first": 0.7,
+      "max_since_first": 0.7,
       "left_time": "09:56"
     },
     {
@@ -779,13 +933,13 @@
       "name": "一心堂",
       "first_time": "09:51",
       "first_price": 13.62,
-      "hits": 2,
+      "hits": 3,
       "max_price": 13.8,
-      "last_time": "09:56",
+      "last_time": "10:01",
       "in_list": true,
       "tag": "观察",
-      "cur_price": 13.8,
-      "chg_since_first": 1.32,
+      "cur_price": 13.74,
+      "chg_since_first": 0.88,
       "max_since_first": 1.32
     },
     {
@@ -793,13 +947,13 @@
       "name": "泉阳泉",
       "first_time": "09:56",
       "first_price": 9.04,
-      "hits": 1,
+      "hits": 2,
       "max_price": 9.04,
-      "last_time": "09:56",
+      "last_time": "10:01",
       "in_list": true,
       "tag": "谨慎",
-      "cur_price": 9.04,
-      "chg_since_first": 0.0,
+      "cur_price": 8.99,
+      "chg_since_first": -0.55,
       "max_since_first": 0.0
     },
     {
@@ -810,11 +964,12 @@
       "hits": 1,
       "max_price": 22.81,
       "last_time": "09:56",
-      "in_list": true,
+      "in_list": false,
       "tag": "重点关注",
-      "cur_price": 22.81,
-      "chg_since_first": 0.0,
-      "max_since_first": 0.0
+      "cur_price": 22.66,
+      "chg_since_first": -0.66,
+      "max_since_first": 0.0,
+      "left_time": "10:01"
     },
     {
       "code": "sz002690",
@@ -824,9 +979,122 @@
       "hits": 1,
       "max_price": 18.69,
       "last_time": "09:56",
+      "in_list": false,
+      "tag": "观察",
+      "cur_price": 18.65,
+      "chg_since_first": -0.21,
+      "max_since_first": 0.0,
+      "left_time": "10:01"
+    },
+    {
+      "code": "sh600570",
+      "name": "恒生电子",
+      "first_time": "10:01",
+      "first_price": 22.39,
+      "hits": 1,
+      "max_price": 22.39,
+      "last_time": "10:01",
+      "in_list": true,
+      "tag": "重点关注",
+      "cur_price": 22.39,
+      "chg_since_first": 0.0,
+      "max_since_first": 0.0
+    },
+    {
+      "code": "sh603600",
+      "name": "永艺股份",
+      "first_time": "10:01",
+      "first_price": 11.42,
+      "hits": 1,
+      "max_price": 11.42,
+      "last_time": "10:01",
+      "in_list": true,
+      "tag": "谨慎",
+      "cur_price": 11.42,
+      "chg_since_first": 0.0,
+      "max_since_first": 0.0
+    },
+    {
+      "code": "sz000426",
+      "name": "兴业银锡",
+      "first_time": "10:01",
+      "first_price": 21.34,
+      "hits": 1,
+      "max_price": 21.34,
+      "last_time": "10:01",
       "in_list": true,
       "tag": "观察",
-      "cur_price": 18.69,
+      "cur_price": 21.34,
+      "chg_since_first": 0.0,
+      "max_since_first": 0.0
+    },
+    {
+      "code": "sz002568",
+      "name": "百润股份",
+      "first_time": "10:01",
+      "first_price": 18.35,
+      "hits": 1,
+      "max_price": 18.35,
+      "last_time": "10:01",
+      "in_list": true,
+      "tag": "重点关注",
+      "cur_price": 18.35,
+      "chg_since_first": 0.0,
+      "max_since_first": 0.0
+    },
+    {
+      "code": "sz002623",
+      "name": "亚玛顿",
+      "first_time": "10:01",
+      "first_price": 18.09,
+      "hits": 1,
+      "max_price": 18.09,
+      "last_time": "10:01",
+      "in_list": true,
+      "tag": "谨慎",
+      "cur_price": 18.09,
+      "chg_since_first": 0.0,
+      "max_since_first": 0.0
+    },
+    {
+      "code": "sz002638",
+      "name": "勤上股份",
+      "first_time": "10:01",
+      "first_price": 4.59,
+      "hits": 1,
+      "max_price": 4.59,
+      "last_time": "10:01",
+      "in_list": true,
+      "tag": "重点关注",
+      "cur_price": 4.59,
+      "chg_since_first": 0.0,
+      "max_since_first": 0.0
+    },
+    {
+      "code": "sz002955",
+      "name": "鸿合科技",
+      "first_time": "10:01",
+      "first_price": 27.66,
+      "hits": 1,
+      "max_price": 27.66,
+      "last_time": "10:01",
+      "in_list": true,
+      "tag": "谨慎",
+      "cur_price": 27.66,
+      "chg_since_first": 0.0,
+      "max_since_first": 0.0
+    },
+    {
+      "code": "sz003010",
+      "name": "若羽臣",
+      "first_time": "10:01",
+      "first_price": 28.4,
+      "hits": 1,
+      "max_price": 28.4,
+      "last_time": "10:01",
+      "in_list": true,
+      "tag": "观察",
+      "cur_price": 28.4,
       "chg_since_first": 0.0,
       "max_since_first": 0.0
     }
@@ -834,67 +1102,67 @@
   "sectors": {
     "ok": false,
     "errors": [
-      "东方财富: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "板块资金流: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     ],
     "items": [
       {
-        "name": "贵金属",
-        "chg": 2.68,
-        "up": 14,
-        "down": 0,
-        "leader": "山金国际",
-        "leader_chg": 4.55,
-        "leader_price": 24.36,
-        "net_inflow": 281000000.0
-      },
-      {
-        "name": "旅游及酒店",
-        "chg": 2.57,
-        "up": 35,
+        "name": "餐饮",
+        "chg": 4.37,
+        "up": 4,
         "down": 0,
         "leader": "西安饮食",
         "leader_chg": 10.05,
         "leader_price": 6.24,
-        "net_inflow": 152000000.0
+        "net_inflow": null
       },
       {
-        "name": "造纸",
-        "chg": 2.23,
-        "up": 22,
+        "name": "黄金",
+        "chg": 3.93,
+        "up": 10,
+        "down": 0,
+        "leader": "赤峰黄金",
+        "leader_chg": 5.4,
+        "leader_price": 38.17,
+        "net_inflow": null
+      },
+      {
+        "name": "线下药店",
+        "chg": 3.9,
+        "up": 8,
+        "down": 0,
+        "leader": "漱玉平民",
+        "leader_chg": 5.99,
+        "leader_price": 11.12,
+        "net_inflow": null
+      },
+      {
+        "name": "医美服务",
+        "chg": 3.83,
+        "up": 1,
         "down": 1,
-        "leader": "恒丰纸业",
-        "leader_chg": 9.98,
-        "leader_price": 10.58,
-        "net_inflow": 208000000.0
+        "leader": "朗姿股份",
+        "leader_chg": 8.34,
+        "leader_price": 16.55,
+        "net_inflow": null
       },
       {
-        "name": "医药商业",
-        "chg": 2.21,
-        "up": 30,
-        "down": 1,
-        "leader": "塞力医疗",
-        "leader_chg": 6.88,
-        "leader_price": 14.45,
-        "net_inflow": 278000000.0
-      },
-      {
-        "name": "美容护理",
-        "chg": 2.17,
-        "up": 27,
-        "down": 7,
-        "leader": "嘉亨家化",
-        "leader_chg": 11.6,
-        "leader_price": 25.2,
-        "net_inflow": 87000000.0
+        "name": "贵金属",
+        "chg": 3.8,
+        "up": 13,
+        "down": 0,
+        "leader": "赤峰黄金",
+        "leader_chg": 5.4,
+        "leader_price": 38.17,
+        "net_inflow": null
       }
     ],
-    "source": "同花顺",
-    "flow_label": "净流入",
-    "flow_unit_guess": "亿元"
+    "source": "东方财富",
+    "flow_match_ratio": null,
+    "flow_label": "主力净流入"
   },
   "lowamt": {
     "ok": true,
-    "updated": "2026-12-07 09:57:02",
+    "updated": "2026-12-07 10:01:40",
     "hold_days": 20,
     "k": 5,
     "calendar": "sina",
@@ -1032,9 +1300,9 @@
       "elapsed": 5,
       "next_rebalance": "2026-12-28",
       "period_ret": null,
-      "bench_ret": -2.24,
+      "bench_ret": -1.75,
       "cum_nav": 0.917,
-      "cum_bench": 0.9487
+      "cum_bench": 0.9535
     },
     "history": [
       {
@@ -1054,7 +1322,7 @@
   },
   "obspool": {
     "ok": true,
-    "updated": "2026-12-07 09:57:02",
+    "updated": "2026-12-07 10:01:40",
     "min_amt": 50000000.0,
     "as_of": "2026-12-04",
     "pool": 68,
@@ -1073,8 +1341,8 @@
         "rk_pvcorr": 1,
         "rk_ivol": 32,
         "low_cand": false,
-        "live": 2.25,
-        "live_chg": -0.44
+        "live": 2.27,
+        "live_chg": 0.44
       },
       {
         "code": "002266",
@@ -1089,8 +1357,8 @@
         "rk_pvcorr": 12,
         "rk_ivol": 19,
         "low_cand": false,
-        "live": 3.51,
-        "live_chg": 0.57
+        "live": 3.53,
+        "live_chg": 1.15
       },
       {
         "code": "000767",
@@ -1105,8 +1373,8 @@
         "rk_pvcorr": 10,
         "rk_ivol": 10,
         "low_cand": false,
-        "live": 2.68,
-        "live_chg": 0.37
+        "live": 2.69,
+        "live_chg": 0.75
       },
       {
         "code": "603818",
@@ -1121,8 +1389,8 @@
         "rk_pvcorr": 19,
         "rk_ivol": 71,
         "low_cand": false,
-        "live": 2.62,
-        "live_chg": 0.0
+        "live": 2.66,
+        "live_chg": 1.53
       },
       {
         "code": "000813",
@@ -1153,8 +1421,8 @@
         "rk_pvcorr": 4,
         "rk_ivol": 12,
         "low_cand": false,
-        "live": 2.95,
-        "live_chg": 1.03
+        "live": 2.96,
+        "live_chg": 1.37
       },
       {
         "code": "601388",
@@ -1169,8 +1437,8 @@
         "rk_pvcorr": 22,
         "rk_ivol": 1,
         "low_cand": false,
-        "live": 2.66,
-        "live_chg": 0.38
+        "live": 2.67,
+        "live_chg": 0.75
       },
       {
         "code": "601399",
@@ -1185,8 +1453,8 @@
         "rk_pvcorr": 16,
         "rk_ivol": 22,
         "low_cand": false,
-        "live": 2.84,
-        "live_chg": -0.35
+        "live": 2.85,
+        "live_chg": 0.0
       },
       {
         "code": "002239",
@@ -1217,8 +1485,8 @@
         "rk_pvcorr": 38,
         "rk_ivol": 37,
         "low_cand": false,
-        "live": 2.78,
-        "live_chg": 3.35
+        "live": 2.84,
+        "live_chg": 5.58
       },
       {
         "code": "000589",
@@ -1233,8 +1501,8 @@
         "rk_pvcorr": 9,
         "rk_ivol": 3,
         "low_cand": false,
-        "live": 3.94,
-        "live_chg": 2.34
+        "live": 3.95,
+        "live_chg": 2.6
       },
       {
         "code": "000825",
@@ -1265,8 +1533,8 @@
         "rk_pvcorr": 43,
         "rk_ivol": 7,
         "low_cand": false,
-        "live": 2.3,
-        "live_chg": -0.43
+        "live": 2.32,
+        "live_chg": 0.43
       },
       {
         "code": "002437",
@@ -1281,8 +1549,8 @@
         "rk_pvcorr": 56,
         "rk_ivol": 34,
         "low_cand": false,
-        "live": 2.66,
-        "live_chg": 0.76
+        "live": 2.67,
+        "live_chg": 1.14
       },
       {
         "code": "600008",
@@ -1313,8 +1581,8 @@
         "rk_pvcorr": 54,
         "rk_ivol": 41,
         "low_cand": false,
-        "live": 3.02,
-        "live_chg": -0.33
+        "live": 3.06,
+        "live_chg": 0.99
       },
       {
         "code": "000863",
@@ -1329,8 +1597,8 @@
         "rk_pvcorr": 24,
         "rk_ivol": 56,
         "low_cand": false,
-        "live": 3.43,
-        "live_chg": -1.15
+        "live": 3.48,
+        "live_chg": 0.29
       },
       {
         "code": "000875",
@@ -1345,8 +1613,8 @@
         "rk_pvcorr": 28,
         "rk_ivol": 40,
         "low_cand": false,
-        "live": 3.62,
-        "live_chg": 0.28
+        "live": 3.63,
+        "live_chg": 0.55
       },
       {
         "code": "600635",
@@ -1361,8 +1629,8 @@
         "rk_pvcorr": 46,
         "rk_ivol": 6,
         "low_cand": false,
-        "live": 3.64,
-        "live_chg": 0.28
+        "live": 3.65,
+        "live_chg": 0.55
       },
       {
         "code": "000090",
@@ -1393,8 +1661,8 @@
         "rk_pvcorr": 18,
         "rk_ivol": 60,
         "low_cand": false,
-        "live": 3.56,
-        "live_chg": 1.14
+        "live": 3.58,
+        "live_chg": 1.7
       },
       {
         "code": "600997",
@@ -1409,8 +1677,8 @@
         "rk_pvcorr": 15,
         "rk_ivol": 53,
         "low_cand": false,
-        "live": 4.6,
-        "live_chg": 0.66
+        "live": 4.61,
+        "live_chg": 0.88
       },
       {
         "code": "002067",
@@ -1425,8 +1693,8 @@
         "rk_pvcorr": 34,
         "rk_ivol": 18,
         "low_cand": false,
-        "live": 3.22,
-        "live_chg": 1.58
+        "live": 3.23,
+        "live_chg": 1.89
       },
       {
         "code": "000927",
@@ -1473,8 +1741,8 @@
         "rk_pvcorr": 63,
         "rk_ivol": 25,
         "low_cand": false,
-        "live": 4.39,
-        "live_chg": -0.68
+        "live": 4.42,
+        "live_chg": 0.0
       },
       {
         "code": "600844",
@@ -1489,8 +1757,8 @@
         "rk_pvcorr": 26,
         "rk_ivol": 49,
         "low_cand": false,
-        "live": 2.4,
-        "live_chg": -1.23
+        "live": 2.42,
+        "live_chg": -0.41
       },
       {
         "code": "600477",
@@ -1521,8 +1789,8 @@
         "rk_pvcorr": 31,
         "rk_ivol": 21,
         "low_cand": false,
-        "live": 2.85,
-        "live_chg": -0.35
+        "live": 2.87,
+        "live_chg": 0.35
       },
       {
         "code": "601390",
@@ -1552,146 +1820,146 @@
       {
         "date": "2026-12-04",
         "days": 1,
-        "ret": 0.37,
-        "bench": 0.3,
-        "excess": 0.07
+        "ret": 0.86,
+        "bench": 0.81,
+        "excess": 0.05
       },
       {
         "date": "2026-12-03",
         "days": 2,
-        "ret": -2.85,
-        "bench": -3.16,
-        "excess": 0.31
+        "ret": -2.24,
+        "bench": -2.68,
+        "excess": 0.43
       },
       {
         "date": "2026-12-02",
         "days": 3,
-        "ret": -2.05,
-        "bench": -2.48,
-        "excess": 0.42
+        "ret": -1.62,
+        "bench": -1.99,
+        "excess": 0.37
       },
       {
         "date": "2026-12-01",
         "days": 4,
-        "ret": -2.32,
-        "bench": -1.64,
-        "excess": -0.68
+        "ret": -1.86,
+        "bench": -1.14,
+        "excess": -0.71
       },
       {
         "date": "2026-11-30",
         "days": 5,
-        "ret": -3.25,
-        "bench": -2.24,
-        "excess": -1.01
+        "ret": -2.92,
+        "bench": -1.75,
+        "excess": -1.17
       },
       {
         "date": "2026-11-27",
         "days": 6,
-        "ret": -0.99,
-        "bench": 0.4,
-        "excess": -1.39
+        "ret": -0.47,
+        "bench": 0.91,
+        "excess": -1.38
       },
       {
         "date": "2026-11-26",
         "days": 7,
-        "ret": 1.99,
-        "bench": 5.64,
-        "excess": -3.65
+        "ret": 2.54,
+        "bench": 6.18,
+        "excess": -3.64
       },
       {
         "date": "2026-11-25",
         "days": 8,
-        "ret": 4.57,
-        "bench": 5.48,
-        "excess": -0.91
+        "ret": 5.08,
+        "bench": 6.04,
+        "excess": -0.95
       },
       {
         "date": "2026-11-24",
         "days": 9,
-        "ret": 1.28,
-        "bench": 2.4,
-        "excess": -1.12
+        "ret": 1.88,
+        "bench": 2.94,
+        "excess": -1.05
       },
       {
         "date": "2026-11-23",
         "days": 10,
-        "ret": -0.16,
-        "bench": 1.96,
-        "excess": -2.12
+        "ret": 0.21,
+        "bench": 2.5,
+        "excess": -2.28
       },
       {
         "date": "2026-11-20",
         "days": 11,
-        "ret": -0.29,
-        "bench": 4.03,
-        "excess": -4.32
+        "ret": 0.18,
+        "bench": 4.58,
+        "excess": -4.4
       },
       {
         "date": "2026-11-19",
         "days": 12,
-        "ret": -2.53,
-        "bench": -0.31,
-        "excess": -2.21
+        "ret": -2.02,
+        "bench": 0.21,
+        "excess": -2.23
       },
       {
         "date": "2026-11-18",
         "days": 13,
-        "ret": -5.06,
-        "bench": -2.55,
-        "excess": -2.51
+        "ret": -4.51,
+        "bench": -2.04,
+        "excess": -2.46
       },
       {
         "date": "2026-11-17",
         "days": 14,
-        "ret": -5.41,
-        "bench": -3.46,
-        "excess": -1.95
+        "ret": -5.06,
+        "bench": -2.96,
+        "excess": -2.1
       },
       {
         "date": "2026-11-16",
         "days": 15,
-        "ret": -4.8,
-        "bench": -4.69,
-        "excess": -0.12
+        "ret": -4.33,
+        "bench": -4.2,
+        "excess": -0.14
       }
     ]
   },
   "potential_live": {
-    "updated": "2026-12-07 09:57:02",
+    "updated": "2026-12-07 10:01:41",
     "items": {
       "000631": {
-        "zdf": 0.4,
-        "price": 2.52,
+        "zdf": 1.2,
+        "price": 2.54,
         "vx": null,
         "flag": null
       },
       "600715": {
-        "zdf": -4.48,
-        "price": 2.13,
+        "zdf": -2.69,
+        "price": 2.17,
         "vx": null,
         "flag": null
       },
       "600478": {
-        "zdf": -0.33,
-        "price": 3.02,
+        "zdf": 0.99,
+        "price": 3.06,
         "vx": null,
         "flag": null
       },
       "600620": {
-        "zdf": 0.31,
-        "price": 3.26,
+        "zdf": 0.92,
+        "price": 3.28,
         "vx": null,
         "flag": null
       },
       "002124": {
-        "zdf": -1.97,
-        "price": 1.99,
+        "zdf": -1.48,
+        "price": 2.0,
         "vx": null,
         "flag": null
       },
       "600691": {
-        "zdf": -2.7,
-        "price": 2.16,
+        "zdf": -1.8,
+        "price": 2.18,
         "vx": null,
         "flag": null
       },
@@ -1708,14 +1976,14 @@
         "flag": null
       },
       "000757": {
-        "zdf": 0.31,
-        "price": 3.24,
+        "zdf": 1.24,
+        "price": 3.27,
         "vx": null,
         "flag": null
       },
       "603815": {
-        "zdf": 0.0,
-        "price": 3.67,
+        "zdf": 0.82,
+        "price": 3.7,
         "vx": null,
         "flag": null
       },
@@ -1726,68 +1994,68 @@
         "flag": null
       },
       "600558": {
-        "zdf": -1.37,
-        "price": 4.33,
+        "zdf": -0.91,
+        "price": 4.35,
         "vx": null,
         "flag": null
       },
       "600831": {
-        "zdf": -0.39,
-        "price": 2.57,
+        "zdf": 1.16,
+        "price": 2.61,
         "vx": null,
         "flag": null
       },
       "600792": {
-        "zdf": -0.3,
-        "price": 3.31,
+        "zdf": 0.3,
+        "price": 3.33,
         "vx": null,
         "flag": null
       },
       "002567": {
-        "zdf": -2.32,
-        "price": 3.79,
+        "zdf": -1.8,
+        "price": 3.81,
         "vx": null,
         "flag": null
       },
       "600162": {
-        "zdf": -0.61,
-        "price": 3.24,
+        "zdf": 0.31,
+        "price": 3.27,
         "vx": null,
         "flag": null
       },
       "601956": {
-        "zdf": 0.68,
-        "price": 4.44,
+        "zdf": 1.13,
+        "price": 4.46,
         "vx": null,
         "flag": null
       },
       "002316": {
-        "zdf": -2.11,
-        "price": 3.72,
+        "zdf": -0.26,
+        "price": 3.79,
         "vx": null,
         "flag": null
       },
       "600604": {
-        "zdf": -0.25,
-        "price": 4.04,
+        "zdf": 0.25,
+        "price": 4.06,
         "vx": null,
         "flag": null
       },
       "600403": {
-        "zdf": 0.2,
-        "price": 5.04,
+        "zdf": 0.6,
+        "price": 5.06,
         "vx": null,
         "flag": null
       },
       "000839": {
-        "zdf": -0.82,
-        "price": 2.43,
+        "zdf": 0.0,
+        "price": 2.45,
         "vx": null,
         "flag": null
       },
       "000619": {
-        "zdf": 0.25,
-        "price": 3.99,
+        "zdf": 1.01,
+        "price": 4.02,
         "vx": null,
         "flag": null
       },
@@ -1798,44 +2066,44 @@
         "flag": null
       },
       "603900": {
-        "zdf": 0.41,
-        "price": 4.85,
+        "zdf": 0.83,
+        "price": 4.87,
         "vx": null,
         "flag": null
       },
       "600212": {
-        "zdf": -2.79,
-        "price": 3.83,
+        "zdf": -1.52,
+        "price": 3.88,
         "vx": null,
         "flag": null
       },
       "000566": {
-        "zdf": 1.14,
-        "price": 3.56,
+        "zdf": 1.7,
+        "price": 3.58,
         "vx": null,
         "flag": null
       },
       "603818": {
-        "zdf": 0.0,
-        "price": 2.62,
+        "zdf": 1.53,
+        "price": 2.66,
         "vx": null,
         "flag": null
       },
       "600358": {
-        "zdf": -0.44,
-        "price": 4.48,
+        "zdf": 0.22,
+        "price": 4.51,
         "vx": null,
         "flag": null
       },
       "002307": {
-        "zdf": 0.0,
-        "price": 2.55,
+        "zdf": 0.39,
+        "price": 2.56,
         "vx": null,
         "flag": null
       },
       "000753": {
-        "zdf": 0.51,
-        "price": 3.91,
+        "zdf": 1.8,
+        "price": 3.96,
         "vx": null,
         "flag": null
       },
@@ -1846,26 +2114,26 @@
         "flag": null
       },
       "002081": {
-        "zdf": -1.12,
-        "price": 4.43,
+        "zdf": 0.67,
+        "price": 4.51,
         "vx": null,
         "flag": null
       },
       "601778": {
-        "zdf": 3.35,
-        "price": 2.78,
+        "zdf": 5.58,
+        "price": 2.84,
         "vx": null,
         "flag": null
       },
       "002437": {
-        "zdf": 0.76,
-        "price": 2.66,
+        "zdf": 1.14,
+        "price": 2.67,
         "vx": null,
         "flag": null
       },
       "000030": {
-        "zdf": 0.3,
-        "price": 3.37,
+        "zdf": 0.0,
+        "price": 3.36,
         "vx": null,
         "flag": null
       },
@@ -1876,8 +2144,8 @@
         "flag": null
       },
       "603717": {
-        "zdf": -0.23,
-        "price": 4.41,
+        "zdf": 0.23,
+        "price": 4.43,
         "vx": null,
         "flag": null
       },
@@ -1888,14 +2156,14 @@
         "flag": null
       },
       "000607": {
-        "zdf": -0.61,
-        "price": 3.25,
+        "zdf": 1.22,
+        "price": 3.31,
         "vx": null,
         "flag": null
       },
       "603007": {
-        "zdf": 0.27,
-        "price": 3.65,
+        "zdf": 1.65,
+        "price": 3.7,
         "vx": null,
         "flag": null
       },
@@ -1906,68 +2174,68 @@
         "flag": null
       },
       "002554": {
-        "zdf": 0.44,
-        "price": 2.26,
+        "zdf": 0.89,
+        "price": 2.27,
         "vx": null,
         "flag": null
       },
       "000523": {
-        "zdf": 0.75,
-        "price": 2.69,
+        "zdf": 1.5,
+        "price": 2.71,
         "vx": null,
         "flag": null
       },
       "600067": {
-        "zdf": -0.48,
-        "price": 2.09,
+        "zdf": 0.95,
+        "price": 2.12,
         "vx": null,
         "flag": null
       },
       "600796": {
-        "zdf": 0.23,
-        "price": 4.31,
+        "zdf": 0.47,
+        "price": 4.32,
         "vx": null,
         "flag": null
       },
       "000659": {
-        "zdf": 0.93,
-        "price": 2.16,
+        "zdf": 1.87,
+        "price": 2.18,
         "vx": null,
         "flag": null
       },
       "000802": {
-        "zdf": -7.4,
-        "price": 3.38,
-        "vx": null,
-        "flag": null
-      },
-      "002535": {
-        "zdf": -1.36,
-        "price": 2.17,
-        "vx": null,
-        "flag": null
-      },
-      "600481": {
-        "zdf": -0.64,
-        "price": 3.12,
-        "vx": null,
-        "flag": null
-      },
-      "000863": {
-        "zdf": -1.15,
+        "zdf": -6.03,
         "price": 3.43,
         "vx": null,
         "flag": null
       },
+      "002535": {
+        "zdf": 0.45,
+        "price": 2.21,
+        "vx": null,
+        "flag": null
+      },
+      "600481": {
+        "zdf": 0.64,
+        "price": 3.16,
+        "vx": null,
+        "flag": null
+      },
+      "000863": {
+        "zdf": 0.29,
+        "price": 3.48,
+        "vx": null,
+        "flag": null
+      },
       "600684": {
-        "zdf": -0.36,
-        "price": 2.77,
+        "zdf": 0.36,
+        "price": 2.79,
         "vx": null,
         "flag": null
       },
       "000955": {
-        "zdf": 0.66,
-        "price": 3.07,
+        "zdf": 1.97,
+        "price": 3.11,
         "vx": null,
         "flag": null
       }
@@ -1976,9 +2244,9 @@
   "sentiment": {
     "ok": true,
     "errors": [],
-    "zt_count": 34,
+    "zt_count": 38,
     "max_lianban": 4,
-    "first_board": 26,
+    "first_board": 30,
     "lianban_count": 8,
     "lianban_dist": [
       {
@@ -2012,34 +2280,34 @@
         "opens": 0
       },
       {
-        "code": "000555",
-        "name": "神州信息",
-        "boards": 3,
-        "industry": "IT服务Ⅱ",
-        "first_seal": "093003",
-        "opens": 0
-      },
-      {
         "code": "001255",
         "name": "博菲电气",
         "boards": 3,
         "industry": "塑料",
         "first_seal": "093348",
         "opens": 2
+      },
+      {
+        "code": "000555",
+        "name": "神州信息",
+        "boards": 3,
+        "industry": "IT服务Ⅱ",
+        "first_seal": "093003",
+        "opens": 0
       }
     ],
-    "zb_count": 7,
-    "zb_rate": 17.1,
+    "zb_count": 8,
+    "zb_rate": 17.4,
     "prev_zt_count": 37,
-    "prev_zt_avg_chg": 2.6,
-    "prev_zt_up_ratio": 67.6,
-    "prev_lianban_avg_chg": 4.57
+    "prev_zt_avg_chg": 2.25,
+    "prev_zt_up_ratio": 64.9,
+    "prev_lianban_avg_chg": 4.15
   },
   "health": {
-    "run_started": "09:55:01",
-    "compute_seconds": 122.0,
-    "prev_duration": 115.5,
-    "runs_ok_today": 11,
+    "run_started": "10:00:01",
+    "compute_seconds": 100.5,
+    "prev_duration": 129.3,
+    "runs_ok_today": 12,
     "runs_fail_today": 0,
     "last_error": null,
     "amount_source": "turnover 字段(与推算值比值 0.99)",
