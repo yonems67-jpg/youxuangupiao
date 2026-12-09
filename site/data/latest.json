@@ -1,29 +1,31 @@
 {
-  "update_date": "2026-12-09 09:05:11",
+  "update_date": "2026-12-09 09:10:10",
   "market": {
-    "market_score": 94.1,
+    "market_score": 92.4,
     "market_status": "强势",
     "suggested_position": "6~8成",
-    "up_count": 5235,
-    "down_count": 312,
-    "limit_up_count": 180,
+    "up_count": 5046,
+    "down_count": 308,
+    "limit_up_count": 179,
     "limit_down_count": 11,
-    "total_count": 5583
+    "total_count": 5582
   },
   "fallback_status": {
     "used_tier": 2,
     "tier_name": "极度缩量防御模式",
     "target_count": 15,
-    "actual_count": 3,
-    "fallback_note": "市场状态「强势」目标选出 15 只,经 Tier2(极度缩量防御模式) 筛选后实际选出 3 只。 已触发降级,当前盘面偏冷/缩量。 入选≤3只,单票仓位已压缩至5.0%上限。"
+    "actual_count": 2,
+    "fallback_note": "市场状态「强势」目标选出 15 只,经 Tier2(极度缩量防御模式) 筛选后实际选出 2 只。 已触发降级,当前盘面偏冷/缩量。 入选≤3只,单票仓位已压缩至5.0%上限。"
   },
   "risk": {
     "top_industry": "其他家居用品",
-    "top_industry_share": 0.33,
-    "industry_concentration_warning": false,
+    "top_industry_share": 0.5,
+    "industry_concentration_warning": true,
     "market_risk_warning": false,
-    "suggest_reduce_position": false,
-    "notes": []
+    "suggest_reduce_position": true,
+    "notes": [
+      "入选股票中「其他家居用品」占比达 50%,行业集中度偏高"
+    ]
   },
   "stocks": [
     {
@@ -46,7 +48,7 @@
       "距20日新高比例": 1.0,
       "距60日高点回撤": -0.039393939393939426,
       "连跌天数": 0,
-      "score": 85.0,
+      "score": 77.5,
       "建议仓位": 5.0,
       "操作建议": "重点关注",
       "超跌弱势": false
@@ -61,7 +63,7 @@
       "量比": 1.99,
       "振幅": 5.13,
       "行业": "医药生物",
-      "行业相对强度": 1.0888755020080318,
+      "行业相对强度": 1.1665461847389555,
       "成交额": 273190000.0,
       "当前成交额": 273190000.0,
       "流通市值": 49.0,
@@ -71,32 +73,7 @@
       "距20日新高比例": 1.0,
       "距60日高点回撤": -0.010638297872340385,
       "连跌天数": 0,
-      "score": 33.3,
-      "建议仓位": 5.0,
-      "操作建议": "观察",
-      "超跌弱势": false
-    },
-    {
-      "代码": "sh601778",
-      "名称": "晶科科技",
-      "最新价": 3.06,
-      "涨跌幅": 3.38,
-      "换手率": 8.53,
-      "预估全天换手率": 8.53,
-      "量比": 3.44,
-      "振幅": 6.42,
-      "行业": "光伏发电",
-      "行业相对强度": 0.3976923076923078,
-      "成交额": 960140000.0,
-      "当前成交额": 960140000.0,
-      "流通市值": 113.93,
-      "ma_aligned": false,
-      "volume_spike": true,
-      "breakout": false,
-      "距20日新高比例": 0.9272727272727274,
-      "距60日高点回撤": -0.2093023255813954,
-      "连跌天数": 0,
-      "score": 32.4,
+      "score": 22.5,
       "建议仓位": 5.0,
       "操作建议": "谨慎",
       "超跌弱势": false
@@ -111,22 +88,23 @@
       "hits": 2,
       "max_price": 3.06,
       "last_time": "09:05",
-      "in_list": true,
+      "in_list": false,
       "tag": "谨慎",
       "cur_price": 3.06,
       "chg_since_first": 0.0,
-      "max_since_first": 0.0
+      "max_since_first": 0.0,
+      "left_time": "09:10"
     },
     {
       "code": "sh603998",
       "name": "方盛制药",
       "first_time": "09:00",
       "first_price": 11.16,
-      "hits": 2,
+      "hits": 3,
       "max_price": 11.16,
-      "last_time": "09:05",
+      "last_time": "09:10",
       "in_list": true,
-      "tag": "观察",
+      "tag": "谨慎",
       "cur_price": 11.16,
       "chg_since_first": 0.0,
       "max_since_first": 0.0
@@ -136,9 +114,9 @@
       "name": "悍高集团",
       "first_time": "09:00",
       "first_price": 38.04,
-      "hits": 2,
+      "hits": 3,
       "max_price": 38.04,
-      "last_time": "09:05",
+      "last_time": "09:10",
       "in_list": true,
       "tag": "重点关注",
       "cur_price": 38.04,
@@ -209,7 +187,7 @@
   },
   "lowamt": {
     "ok": true,
-    "updated": "2026-12-09 09:05:40",
+    "updated": "2026-12-09 09:10:39",
     "hold_days": 20,
     "k": 5,
     "calendar": "sina",
@@ -379,7 +357,7 @@
   },
   "obspool": {
     "ok": true,
-    "updated": "2026-12-09 09:05:40",
+    "updated": "2026-12-09 09:10:39",
     "min_amt": 50000000.0,
     "as_of": "2026-12-08",
     "pool": 53,
@@ -982,7 +960,7 @@
     ]
   },
   "potential_live": {
-    "updated": "2026-12-09 09:05:40",
+    "updated": "2026-12-09 09:10:39",
     "items": {
       "000701": {
         "zdf": 4.09,
@@ -991,7 +969,7 @@
         "flag": null
       },
       "600586": {
-        "zdf": 2.67,
+        "zdf": 0.0,
         "price": 3.08,
         "vx": null,
         "flag": null
@@ -1003,7 +981,7 @@
         "flag": null
       },
       "000631": {
-        "zdf": 1.98,
+        "zdf": 0.0,
         "price": 2.58,
         "vx": null,
         "flag": null
@@ -1027,7 +1005,7 @@
         "flag": null
       },
       "603030": {
-        "zdf": -9.19,
+        "zdf": 0.0,
         "price": 2.57,
         "vx": null,
         "flag": null
@@ -1039,7 +1017,7 @@
         "flag": null
       },
       "600800": {
-        "zdf": 3.23,
+        "zdf": 0.0,
         "price": 2.56,
         "vx": null,
         "flag": null
@@ -1069,13 +1047,13 @@
         "flag": null
       },
       "000652": {
-        "zdf": 1.03,
+        "zdf": 0.0,
         "price": 2.95,
         "vx": null,
         "flag": null
       },
       "600255": {
-        "zdf": 10.08,
+        "zdf": 0.0,
         "price": 2.84,
         "vx": null,
         "flag": null
@@ -1111,7 +1089,7 @@
         "flag": null
       },
       "000560": {
-        "zdf": 3.77,
+        "zdf": 0.0,
         "price": 2.75,
         "vx": null,
         "flag": null
@@ -1135,7 +1113,7 @@
         "flag": null
       },
       "600217": {
-        "zdf": 1.95,
+        "zdf": 0.0,
         "price": 2.61,
         "vx": null,
         "flag": null
@@ -1159,19 +1137,19 @@
         "flag": null
       },
       "601778": {
-        "zdf": 3.38,
+        "zdf": 0.0,
         "price": 3.06,
         "vx": null,
         "flag": null
       },
       "600725": {
-        "zdf": 3.11,
+        "zdf": 0.0,
         "price": 2.65,
         "vx": null,
         "flag": null
       },
       "000620": {
-        "zdf": 5.68,
+        "zdf": 0.0,
         "price": 2.42,
         "vx": null,
         "flag": null
@@ -1183,7 +1161,7 @@
         "flag": null
       },
       "000813": {
-        "zdf": 2.99,
+        "zdf": 0.0,
         "price": 2.41,
         "vx": null,
         "flag": null
@@ -1219,13 +1197,13 @@
         "flag": null
       },
       "000720": {
-        "zdf": 3.45,
+        "zdf": 0.0,
         "price": 3.0,
         "vx": null,
         "flag": null
       },
       "002263": {
-        "zdf": 3.46,
+        "zdf": 0.0,
         "price": 2.69,
         "vx": null,
         "flag": null
@@ -1237,7 +1215,7 @@
         "flag": null
       },
       "000816": {
-        "zdf": 3.75,
+        "zdf": 0.0,
         "price": 2.77,
         "vx": null,
         "flag": null
@@ -1249,13 +1227,13 @@
         "flag": null
       },
       "002225": {
-        "zdf": 3.69,
+        "zdf": 0.0,
         "price": 2.81,
         "vx": null,
         "flag": null
       },
       "002218": {
-        "zdf": 2.68,
+        "zdf": 0.0,
         "price": 3.06,
         "vx": null,
         "flag": null
@@ -1285,7 +1263,7 @@
         "flag": null
       },
       "000809": {
-        "zdf": 1.47,
+        "zdf": 0.0,
         "price": 2.77,
         "vx": null,
         "flag": null
@@ -1315,10 +1293,10 @@
     "prev_lianban_avg_chg": 0.0
   },
   "health": {
-    "run_started": "09:05:01",
-    "compute_seconds": 39.8,
-    "prev_duration": 51.5,
-    "runs_ok_today": 1,
+    "run_started": "09:10:01",
+    "compute_seconds": 39.3,
+    "prev_duration": 45.2,
+    "runs_ok_today": 2,
     "runs_fail_today": 0,
     "last_error": null,
     "amount_source": "turnover 字段(与推算值比值 0.98)",
