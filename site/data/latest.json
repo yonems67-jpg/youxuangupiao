@@ -1,5 +1,5 @@
 {
-  "update_date": "2026-12-21 15:11:35",
+  "update_date": "2026-12-21 15:16:38",
   "market": {
     "market_score": 85.3,
     "market_status": "强势",
@@ -308,9 +308,9 @@
       "name": "电科芯片",
       "first_time": "09:30",
       "first_price": 14.45,
-      "hits": 4,
+      "hits": 5,
       "max_price": 14.59,
-      "last_time": "15:11",
+      "last_time": "15:16",
       "in_list": true,
       "tag": "观察",
       "cur_price": 14.49,
@@ -1283,9 +1283,9 @@
       "name": "南威软件",
       "first_time": "11:03",
       "first_price": 7.23,
-      "hits": 31,
+      "hits": 32,
       "max_price": 7.28,
-      "last_time": "15:11",
+      "last_time": "15:16",
       "in_list": true,
       "tag": "谨慎",
       "cur_price": 7.25,
@@ -1297,9 +1297,9 @@
       "name": "奥飞娱乐",
       "first_time": "11:03",
       "first_price": 7.7,
-      "hits": 31,
+      "hits": 32,
       "max_price": 7.72,
-      "last_time": "15:11",
+      "last_time": "15:16",
       "in_list": true,
       "tag": "观察",
       "cur_price": 7.68,
@@ -1401,9 +1401,9 @@
       "name": "航天发展",
       "first_time": "11:13",
       "first_price": 11.17,
-      "hits": 30,
+      "hits": 31,
       "max_price": 11.19,
-      "last_time": "15:11",
+      "last_time": "15:16",
       "in_list": true,
       "tag": "谨慎",
       "cur_price": 11.16,
@@ -1520,9 +1520,9 @@
       "name": "海汽集团",
       "first_time": "11:39",
       "first_price": 12.22,
-      "hits": 27,
+      "hits": 28,
       "max_price": 12.22,
-      "last_time": "15:11",
+      "last_time": "15:16",
       "in_list": true,
       "tag": "重点关注",
       "cur_price": 12.15,
@@ -1624,9 +1624,9 @@
       "name": "武汉凡谷",
       "first_time": "13:18",
       "first_price": 9.04,
-      "hits": 24,
+      "hits": 25,
       "max_price": 9.1,
-      "last_time": "15:11",
+      "last_time": "15:16",
       "in_list": true,
       "tag": "谨慎",
       "cur_price": 9.02,
@@ -1683,9 +1683,9 @@
       "name": "神驰机电",
       "first_time": "13:42",
       "first_price": 19.15,
-      "hits": 19,
+      "hits": 20,
       "max_price": 19.15,
-      "last_time": "15:11",
+      "last_time": "15:16",
       "in_list": true,
       "tag": "重点关注",
       "cur_price": 18.94,
@@ -1712,9 +1712,9 @@
       "name": "翔鹭钨业",
       "first_time": "13:47",
       "first_price": 22.45,
-      "hits": 18,
+      "hits": 19,
       "max_price": 22.56,
-      "last_time": "15:11",
+      "last_time": "15:16",
       "in_list": true,
       "tag": "观察",
       "cur_price": 22.56,
@@ -1753,69 +1753,67 @@
     }
   ],
   "sectors": {
-    "ok": false,
-    "errors": [
-      "东方财富: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-    ],
+    "ok": true,
+    "errors": [],
     "items": [
       {
+        "name": "横向通用软件",
+        "chg": 10.06,
+        "up": 41,
+        "down": 0,
+        "leader": "吉大正元",
+        "leader_chg": 9.99,
+        "leader_price": 23.67,
+        "net_inflow": 3318677984.0
+      },
+      {
         "name": "软件开发",
-        "chg": 6.93,
-        "up": 139,
+        "chg": 6.87,
+        "up": 141,
         "down": 0,
-        "leader": "高伟达",
-        "leader_chg": 20.04,
-        "leader_price": 11.8,
-        "net_inflow": 7469000000.0
+        "leader": "吉大正元",
+        "leader_chg": 9.99,
+        "leader_price": 23.67,
+        "net_inflow": 5159718144.0
       },
       {
-        "name": "影视院线",
-        "chg": 5.43,
-        "up": 20,
+        "name": "视频媒体",
+        "chg": 6.68,
+        "up": 1,
         "down": 0,
-        "leader": "ST华谊",
-        "leader_chg": 19.78,
-        "leader_price": 1.09,
-        "net_inflow": 1505000000.0
+        "leader": "芒果超媒",
+        "leader_chg": 6.68,
+        "leader_price": 24.75,
+        "net_inflow": 154936294.0
       },
       {
-        "name": "医疗服务",
-        "chg": 4.83,
-        "up": 56,
+        "name": "影视动漫制作",
+        "chg": 6.21,
+        "up": 14,
+        "down": 0,
+        "leader": "上海电影",
+        "leader_chg": 10.0,
+        "leader_price": 30.26,
+        "net_inflow": 390125584.0
+      },
+      {
+        "name": "医疗研发外包",
+        "chg": 6.11,
+        "up": 30,
         "down": 0,
         "leader": "皓元医药",
         "leader_chg": 20.0,
         "leader_price": 108.6,
-        "net_inflow": 3098000000.0
-      },
-      {
-        "name": "IT服务",
-        "chg": 4.66,
-        "up": 123,
-        "down": 6,
-        "leader": "国子软件",
-        "leader_chg": 22.91,
-        "leader_price": 26.18,
-        "net_inflow": 4589000000.0
-      },
-      {
-        "name": "文化传媒",
-        "chg": 4.24,
-        "up": 79,
-        "down": 6,
-        "leader": "元隆雅图",
-        "leader_chg": 10.04,
-        "leader_price": 12.27,
-        "net_inflow": 6323000000.0
+        "net_inflow": 833917408.0
       }
     ],
-    "source": "同花顺",
-    "flow_label": "净流入",
-    "flow_unit_guess": "亿元"
+    "source": "东方财富",
+    "flow_match_ratio": 100.0,
+    "flow_label": "主力净流入"
   },
   "lowamt": {
     "ok": true,
-    "updated": "2026-12-21 15:12:06",
+    "updated": "2026-12-21 15:16:49",
     "hold_days": 20,
     "k": 5,
     "calendar": "sina",
@@ -2020,7 +2018,7 @@
   },
   "obspool": {
     "ok": true,
-    "updated": "2026-12-21 15:12:06",
+    "updated": "2026-12-21 15:16:50",
     "min_amt": 50000000.0,
     "as_of": "2026-12-18",
     "pool": 1755,
@@ -2623,7 +2621,7 @@
     ]
   },
   "potential_live": {
-    "updated": "2026-12-21 15:12:06",
+    "updated": "2026-12-21 15:16:50",
     "items": {
       "002178": {
         "zdf": 3.11,
@@ -3024,10 +3022,10 @@
     "prev_lianban_avg_chg": 6.78
   },
   "health": {
-    "run_started": "15:10:01",
-    "compute_seconds": 126.5,
-    "prev_duration": 135.1,
-    "runs_ok_today": 42,
+    "run_started": "15:15:01",
+    "compute_seconds": 110.2,
+    "prev_duration": 130.6,
+    "runs_ok_today": 43,
     "runs_fail_today": 4,
     "last_error": {
       "time": "14:57",
