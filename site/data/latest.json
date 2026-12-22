@@ -1,5 +1,5 @@
 {
-  "update_date": "2026-12-22 11:37:02",
+  "update_date": "2026-12-22 11:42:02",
   "market": {
     "market_score": 22.9,
     "market_status": "弱势",
@@ -631,9 +631,9 @@
       "name": "爱柯迪",
       "first_time": "10:48",
       "first_price": 18.58,
-      "hits": 11,
+      "hits": 12,
       "max_price": 18.58,
-      "last_time": "11:37",
+      "last_time": "11:42",
       "in_list": true,
       "tag": "观察",
       "cur_price": 18.38,
@@ -645,9 +645,9 @@
       "name": "豪能股份",
       "first_time": "10:53",
       "first_price": 10.36,
-      "hits": 10,
+      "hits": 11,
       "max_price": 10.45,
-      "last_time": "11:37",
+      "last_time": "11:42",
       "in_list": true,
       "tag": "谨慎",
       "cur_price": 10.23,
@@ -659,9 +659,9 @@
       "name": "嵘泰股份",
       "first_time": "11:04",
       "first_price": 27.5,
-      "hits": 8,
+      "hits": 9,
       "max_price": 27.5,
-      "last_time": "11:37",
+      "last_time": "11:42",
       "in_list": true,
       "tag": "谨慎",
       "cur_price": 27.11,
@@ -688,9 +688,9 @@
       "name": "海陆重工",
       "first_time": "11:32",
       "first_price": 7.16,
-      "hits": 2,
+      "hits": 3,
       "max_price": 7.16,
-      "last_time": "11:37",
+      "last_time": "11:42",
       "in_list": true,
       "tag": "重点关注",
       "cur_price": 7.16,
@@ -699,69 +699,67 @@
     }
   ],
   "sectors": {
-    "ok": false,
-    "errors": [
-      "东方财富: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-    ],
+    "ok": true,
+    "errors": [],
     "items": [
       {
-        "name": "食品加工制造",
-        "chg": 1.28,
-        "up": 53,
-        "down": 12,
-        "leader": "来伊份",
-        "leader_chg": 10.01,
-        "leader_price": 14.51,
-        "net_inflow": -72000000.0
-      },
-      {
-        "name": "农化制品",
-        "chg": 0.82,
-        "up": 31,
-        "down": 25,
-        "leader": "贝斯美",
-        "leader_chg": 11.13,
-        "leader_price": 5.99,
-        "net_inflow": 202999999.99999997
-      },
-      {
-        "name": "机场航运",
-        "chg": 0.36,
+        "name": "零食",
+        "chg": 4.61,
         "up": 10,
+        "down": 0,
+        "leader": "良品铺子",
+        "leader_chg": 9.99,
+        "leader_price": 10.13,
+        "net_inflow": 149849116.0
+      },
+      {
+        "name": "房产租赁经纪",
+        "chg": 3.65,
+        "up": 2,
+        "down": 0,
+        "leader": "我爱我家",
+        "leader_chg": 6.02,
+        "leader_price": 2.82,
+        "net_inflow": 122311248.0
+      },
+      {
+        "name": "其他饰品",
+        "chg": 2.79,
+        "up": 2,
+        "down": 0,
+        "leader": "ST新华锦",
+        "leader_chg": 4.06,
+        "leader_price": 5.38,
+        "net_inflow": 2479951.0
+      },
+      {
+        "name": "休闲食品",
+        "chg": 2.75,
+        "up": 21,
         "down": 1,
-        "leader": "海南机场",
-        "leader_chg": 1.28,
-        "leader_price": 2.38,
-        "net_inflow": 112000000.00000001
+        "leader": "良品铺子",
+        "leader_chg": 9.99,
+        "leader_price": 10.13,
+        "net_inflow": 158799189.0
       },
       {
-        "name": "饮料制造",
-        "chg": 0.35,
-        "up": 25,
-        "down": 22,
-        "leader": "菊乐股份",
-        "leader_chg": 6.22,
-        "leader_price": 39.28,
-        "net_inflow": -90000000.0
-      },
-      {
-        "name": "港口航运",
-        "chg": 0.29,
-        "up": 15,
-        "down": 19,
-        "leader": "海峡股份",
-        "leader_chg": 5.19,
-        "leader_price": 6.08,
-        "net_inflow": 401999999.99999994
+        "name": "钼",
+        "chg": 2.4,
+        "up": 3,
+        "down": 0,
+        "leader": "国城矿业",
+        "leader_chg": 3.55,
+        "leader_price": 19.25,
+        "net_inflow": 78409718.0
       }
     ],
-    "source": "同花顺",
-    "flow_label": "净流入",
-    "flow_unit_guess": "亿元"
+    "source": "东方财富",
+    "flow_match_ratio": 100.0,
+    "flow_label": "主力净流入"
   },
   "lowamt": {
     "ok": true,
-    "updated": "2026-12-22 11:37:33",
+    "updated": "2026-12-22 11:42:17",
     "hold_days": 20,
     "k": 5,
     "calendar": "sina",
@@ -971,7 +969,7 @@
   },
   "obspool": {
     "ok": true,
-    "updated": "2026-12-22 11:37:33",
+    "updated": "2026-12-22 11:42:17",
     "min_amt": 50000000.0,
     "as_of": "2026-12-21",
     "pool": 1718,
@@ -1574,7 +1572,7 @@
     ]
   },
   "potential_live": {
-    "updated": "2026-12-22 11:37:33",
+    "updated": "2026-12-22 11:42:17",
     "items": {
       "002178": {
         "zdf": -3.25,
@@ -1951,10 +1949,10 @@
     "prev_lianban_avg_chg": 4.15
   },
   "health": {
-    "run_started": "11:35:01",
-    "compute_seconds": 153.4,
-    "prev_duration": 135.7,
-    "runs_ok_today": 20,
+    "run_started": "11:40:01",
+    "compute_seconds": 137.4,
+    "prev_duration": 156.6,
+    "runs_ok_today": 21,
     "runs_fail_today": 0,
     "last_error": null,
     "amount_source": "turnover 字段(与推算值比值 1.00)",
