@@ -1,5 +1,5 @@
 {
-  "update_date": "2026-12-23 09:01:04",
+  "update_date": "2026-12-23 09:06:06",
   "market": {
     "market_score": 20.2,
     "market_status": "弱势",
@@ -135,9 +135,9 @@
       "name": "三六零",
       "first_time": "09:01",
       "first_price": 9.2,
-      "hits": 1,
+      "hits": 2,
       "max_price": 9.2,
-      "last_time": "09:01",
+      "last_time": "09:06",
       "in_list": true,
       "tag": "观察",
       "cur_price": 9.2,
@@ -149,9 +149,9 @@
       "name": "天龙股份",
       "first_time": "09:01",
       "first_price": 16.54,
-      "hits": 1,
+      "hits": 2,
       "max_price": 16.54,
-      "last_time": "09:01",
+      "last_time": "09:06",
       "in_list": true,
       "tag": "谨慎",
       "cur_price": 16.54,
@@ -163,9 +163,9 @@
       "name": "中捷资源",
       "first_time": "09:01",
       "first_price": 2.34,
-      "hits": 1,
+      "hits": 2,
       "max_price": 2.34,
-      "last_time": "09:01",
+      "last_time": "09:06",
       "in_list": true,
       "tag": "重点关注",
       "cur_price": 2.34,
@@ -177,9 +177,9 @@
       "name": "海陆重工",
       "first_time": "09:01",
       "first_price": 7.3,
-      "hits": 1,
+      "hits": 2,
       "max_price": 7.3,
-      "last_time": "09:01",
+      "last_time": "09:06",
       "in_list": true,
       "tag": "谨慎",
       "cur_price": 7.3,
@@ -204,13 +204,33 @@
         "net_inflow": 0.0
       },
       {
-        "name": "半导体",
+        "name": "保险",
         "chg": 0.0,
-        "up": 12,
-        "down": 178,
-        "leader": "中晶科技",
-        "leader_chg": 10.01,
-        "leader_price": 29.02,
+        "up": 5,
+        "down": 0,
+        "leader": "中国平安",
+        "leader_chg": 0.84,
+        "leader_price": 54.26,
+        "net_inflow": 0.0
+      },
+      {
+        "name": "养殖业",
+        "chg": 0.0,
+        "up": 6,
+        "down": 27,
+        "leader": "天山生物",
+        "leader_chg": 3.08,
+        "leader_price": 11.06,
+        "net_inflow": 0.0
+      },
+      {
+        "name": "农产品加工",
+        "chg": 0.0,
+        "up": 11,
+        "down": 31,
+        "leader": "东方海洋",
+        "leader_chg": 9.01,
+        "leader_price": 6.29,
         "net_inflow": 0.0
       },
       {
@@ -222,26 +242,6 @@
         "leader_chg": 2.28,
         "leader_price": 8.07,
         "net_inflow": 0.0
-      },
-      {
-        "name": "油气开采及服务",
-        "chg": 0.0,
-        "up": 5,
-        "down": 13,
-        "leader": "中国海油",
-        "leader_chg": 1.69,
-        "leader_price": 30.18,
-        "net_inflow": 0.0
-      },
-      {
-        "name": "化学原料",
-        "chg": 0.0,
-        "up": 4,
-        "down": 51,
-        "leader": "钛能化学",
-        "leader_chg": 2.16,
-        "leader_price": 4.25,
-        "net_inflow": 0.0
       }
     ],
     "source": "同花顺",
@@ -250,7 +250,7 @@
   },
   "lowamt": {
     "ok": true,
-    "updated": "2026-12-23 09:01:34",
+    "updated": "2026-12-23 09:06:37",
     "hold_days": 20,
     "k": 5,
     "calendar": "sina",
@@ -460,7 +460,7 @@
   },
   "obspool": {
     "ok": true,
-    "updated": "2026-12-23 09:01:35",
+    "updated": "2026-12-23 09:06:38",
     "min_amt": 50000000.0,
     "as_of": "2026-12-21",
     "pool": 1718,
@@ -1063,7 +1063,7 @@
     ]
   },
   "potential_live": {
-    "updated": "2026-12-23 09:01:35",
+    "updated": "2026-12-23 09:06:38",
     "items": {
       "002178": {
         "zdf": -3.71,
@@ -1402,10 +1402,10 @@
     "prev_lianban_avg_chg": 0.0
   },
   "health": {
-    "run_started": "09:00:01",
-    "compute_seconds": 94.9,
-    "prev_duration": 99.9,
-    "runs_ok_today": 0,
+    "run_started": "09:05:01",
+    "compute_seconds": 97.9,
+    "prev_duration": 100.6,
+    "runs_ok_today": 1,
     "runs_fail_today": 0,
     "last_error": null,
     "amount_source": "turnover 字段(与推算值比值 1.00)",
