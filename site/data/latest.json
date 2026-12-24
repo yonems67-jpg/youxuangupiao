@@ -1,14 +1,14 @@
 {
-  "update_date": "2026-12-24 09:15:11",
+  "update_date": "2026-12-24 09:20:11",
   "market": {
-    "market_score": 48.2,
+    "market_score": 46.7,
     "market_status": "震荡",
     "suggested_position": "3~5成",
-    "up_count": 723,
-    "down_count": 925,
-    "limit_up_count": 51,
-    "limit_down_count": 55,
-    "total_count": 5547
+    "up_count": 1865,
+    "down_count": 2236,
+    "limit_up_count": 19,
+    "limit_down_count": 57,
+    "total_count": 5580
   },
   "fallback_status": {
     "used_tier": 2,
@@ -37,8 +37,8 @@
       "last_time": "09:05",
       "in_list": false,
       "tag": "重点关注",
-      "cur_price": 10.73,
-      "chg_since_first": 0.0,
+      "cur_price": 9.66,
+      "chg_since_first": -9.97,
       "max_since_first": 0.0,
       "left_time": "09:10"
     },
@@ -52,8 +52,8 @@
       "last_time": "09:05",
       "in_list": false,
       "tag": "谨慎",
-      "cur_price": 5.02,
-      "chg_since_first": -2.52,
+      "cur_price": 4.89,
+      "chg_since_first": -5.05,
       "max_since_first": 0.0,
       "left_time": "09:10"
     },
@@ -63,13 +63,13 @@
       "first_time": "09:00",
       "first_price": 29.6,
       "hits": 3,
-      "max_price": 29.6,
+      "max_price": 29.67,
       "last_time": "09:10",
       "in_list": false,
       "tag": "重点关注",
-      "cur_price": 29.6,
-      "chg_since_first": 0.0,
-      "max_since_first": 0.0,
+      "cur_price": 29.67,
+      "chg_since_first": 0.24,
+      "max_since_first": 0.24,
       "left_time": "09:15"
     },
     {
@@ -82,8 +82,8 @@
       "last_time": "09:05",
       "in_list": false,
       "tag": "观察",
-      "cur_price": 4.01,
-      "chg_since_first": -8.45,
+      "cur_price": 4.02,
+      "chg_since_first": -8.22,
       "max_since_first": 0.0,
       "left_time": "09:10"
     }
@@ -95,53 +95,53 @@
     ],
     "items": [
       {
-        "name": "纺织制造",
-        "chg": 0.0,
-        "up": 8,
+        "name": "影视院线",
+        "chg": 2.19,
+        "up": 2,
+        "down": 18,
+        "leader": "横店影视",
+        "leader_chg": 4.78,
+        "leader_price": 18.87,
+        "net_inflow": 0.0
+      },
+      {
+        "name": "教育",
+        "chg": 1.81,
+        "up": 2,
+        "down": 13,
+        "leader": "学大教育",
+        "leader_chg": 0.17,
+        "leader_price": 35.35,
+        "net_inflow": 0.0
+      },
+      {
+        "name": "工程机械",
+        "chg": 0.69,
+        "up": 12,
         "down": 23,
-        "leader": "华利集团",
-        "leader_chg": 1.51,
-        "leader_price": 41.1,
+        "leader": "五新智能",
+        "leader_chg": 4.29,
+        "leader_price": 25.5,
         "net_inflow": 0.0
       },
       {
-        "name": "保险",
-        "chg": 0.0,
-        "up": 5,
-        "down": 0,
-        "leader": "中国人保",
-        "leader_chg": 2.85,
-        "leader_price": 7.23,
+        "name": "贵金属",
+        "chg": 0.57,
+        "up": 3,
+        "down": 11,
+        "leader": "招金黄金",
+        "leader_chg": 0.43,
+        "leader_price": 13.95,
         "net_inflow": 0.0
       },
       {
-        "name": "养殖业",
-        "chg": 0.0,
-        "up": 9,
-        "down": 27,
-        "leader": "好当家",
-        "leader_chg": 10.1,
-        "leader_price": 3.38,
-        "net_inflow": 0.0
-      },
-      {
-        "name": "农产品加工",
-        "chg": 0.0,
+        "name": "其他电源设备",
+        "chg": 0.57,
         "up": 4,
-        "down": 37,
-        "leader": "东方海洋",
-        "leader_chg": 10.02,
-        "leader_price": 6.92,
-        "net_inflow": 0.0
-      },
-      {
-        "name": "煤炭开采加工",
-        "chg": 0.0,
-        "up": 13,
-        "down": 20,
-        "leader": "广汇能源",
-        "leader_chg": 3.47,
-        "leader_price": 8.35,
+        "down": 31,
+        "leader": "高特电子",
+        "leader_chg": 4.61,
+        "leader_price": 18.39,
         "net_inflow": 0.0
       }
     ],
@@ -151,7 +151,7 @@
   },
   "lowamt": {
     "ok": true,
-    "updated": "2026-12-24 09:15:41",
+    "updated": "2026-12-24 09:20:40",
     "hold_days": 20,
     "k": 5,
     "calendar": "sina",
@@ -339,9 +339,9 @@
       "elapsed": 18,
       "next_rebalance": "2026-12-28",
       "period_ret": null,
-      "bench_ret": -1.43,
+      "bench_ret": -1.48,
       "cum_nav": 0.917,
-      "cum_bench": 0.9566
+      "cum_bench": 0.9562
     },
     "history": [
       {
@@ -361,7 +361,7 @@
   },
   "obspool": {
     "ok": true,
-    "updated": "2026-12-24 09:15:41",
+    "updated": "2026-12-24 09:20:41",
     "min_amt": 50000000.0,
     "as_of": "2026-12-21",
     "pool": 1718,
@@ -380,8 +380,8 @@
         "rk_pvcorr": 1,
         "rk_ivol": 43,
         "low_cand": false,
-        "live": 7.86,
-        "live_chg": -0.13
+        "live": 7.77,
+        "live_chg": -1.27
       },
       {
         "code": "600448",
@@ -412,8 +412,8 @@
         "rk_pvcorr": 3,
         "rk_ivol": 4,
         "low_cand": false,
-        "live": 6.86,
-        "live_chg": 13.39
+        "live": 6.25,
+        "live_chg": 3.31
       },
       {
         "code": "600714",
@@ -428,8 +428,8 @@
         "rk_pvcorr": 4,
         "rk_ivol": 37,
         "low_cand": false,
-        "live": 11.86,
-        "live_chg": -4.89
+        "live": 12.12,
+        "live_chg": -2.81
       },
       {
         "code": "002135",
@@ -444,8 +444,8 @@
         "rk_pvcorr": 3,
         "rk_ivol": 11,
         "low_cand": false,
-        "live": 3.68,
-        "live_chg": -7.07
+        "live": 3.72,
+        "live_chg": -6.06
       },
       {
         "code": "600490",
@@ -492,8 +492,8 @@
         "rk_pvcorr": 1,
         "rk_ivol": 20,
         "low_cand": false,
-        "live": 5.8,
-        "live_chg": -3.33
+        "live": 5.82,
+        "live_chg": -3.0
       },
       {
         "code": "600783",
@@ -508,8 +508,8 @@
         "rk_pvcorr": 13,
         "rk_ivol": 5,
         "low_cand": false,
-        "live": 11.78,
-        "live_chg": -5.0
+        "live": 11.87,
+        "live_chg": -4.27
       },
       {
         "code": "002440",
@@ -540,8 +540,8 @@
         "rk_pvcorr": 3,
         "rk_ivol": 36,
         "low_cand": false,
-        "live": 18.31,
-        "live_chg": -0.65
+        "live": 18.2,
+        "live_chg": -1.25
       },
       {
         "code": "603613",
@@ -556,8 +556,8 @@
         "rk_pvcorr": 10,
         "rk_ivol": 3,
         "low_cand": false,
-        "live": 15.6,
-        "live_chg": -4.76
+        "live": 15.63,
+        "live_chg": -4.58
       },
       {
         "code": "001205",
@@ -572,8 +572,8 @@
         "rk_pvcorr": 11,
         "rk_ivol": 3,
         "low_cand": false,
-        "live": 11.58,
-        "live_chg": -0.09
+        "live": 11.46,
+        "live_chg": -1.12
       },
       {
         "code": "002962",
@@ -604,8 +604,8 @@
         "rk_pvcorr": 5,
         "rk_ivol": 35,
         "low_cand": false,
-        "live": 10.31,
-        "live_chg": -1.34
+        "live": 10.25,
+        "live_chg": -1.91
       },
       {
         "code": "002590",
@@ -620,8 +620,8 @@
         "rk_pvcorr": 4,
         "rk_ivol": 25,
         "low_cand": false,
-        "live": 9.13,
-        "live_chg": -1.3
+        "live": 9.11,
+        "live_chg": -1.51
       },
       {
         "code": "002772",
@@ -668,8 +668,8 @@
         "rk_pvcorr": 5,
         "rk_ivol": 39,
         "low_cand": false,
-        "live": 11.16,
-        "live_chg": -9.27
+        "live": 11.09,
+        "live_chg": -9.84
       },
       {
         "code": "002203",
@@ -684,8 +684,8 @@
         "rk_pvcorr": 2,
         "rk_ivol": 28,
         "low_cand": false,
-        "live": 13.66,
-        "live_chg": -1.73
+        "live": 13.54,
+        "live_chg": -2.59
       },
       {
         "code": "002301",
@@ -700,8 +700,8 @@
         "rk_pvcorr": 9,
         "rk_ivol": 2,
         "low_cand": false,
-        "live": 6.09,
-        "live_chg": -3.79
+        "live": 6.0,
+        "live_chg": -5.21
       },
       {
         "code": "603507",
@@ -732,8 +732,8 @@
         "rk_pvcorr": 12,
         "rk_ivol": 1,
         "low_cand": false,
-        "live": 5.05,
-        "live_chg": -4.54
+        "live": 5.06,
+        "live_chg": -4.35
       },
       {
         "code": "603681",
@@ -748,8 +748,8 @@
         "rk_pvcorr": 5,
         "rk_ivol": 14,
         "low_cand": false,
-        "live": 12.81,
-        "live_chg": -4.12
+        "live": 12.8,
+        "live_chg": -4.19
       },
       {
         "code": "603682",
@@ -844,8 +844,8 @@
         "rk_pvcorr": 7,
         "rk_ivol": 2,
         "low_cand": false,
-        "live": 13.94,
-        "live_chg": -2.59
+        "live": 13.75,
+        "live_chg": -3.91
       }
     ],
     "fetch": {
@@ -859,112 +859,112 @@
       {
         "date": "2026-12-21",
         "days": 3,
-        "ret": -2.67,
-        "bench": -3.13,
-        "excess": 0.46
+        "ret": -3.11,
+        "bench": -3.22,
+        "excess": 0.11
       },
       {
         "date": "2026-12-18",
         "days": 4,
-        "ret": -1.12,
-        "bench": -1.52,
-        "excess": 0.4
+        "ret": -1.5,
+        "bench": -1.61,
+        "excess": 0.11
       },
       {
         "date": "2026-12-17",
         "days": 5,
-        "ret": -1.66,
-        "bench": -1.84,
-        "excess": 0.18
+        "ret": -1.86,
+        "bench": -1.92,
+        "excess": 0.06
       },
       {
         "date": "2026-12-16",
         "days": 6,
-        "ret": -2.57,
-        "bench": -1.79,
-        "excess": -0.78
+        "ret": -2.61,
+        "bench": -1.87,
+        "excess": -0.75
       },
       {
         "date": "2026-12-15",
         "days": 7,
-        "ret": -5.03,
-        "bench": -2.71,
-        "excess": -2.32
+        "ret": -4.97,
+        "bench": -2.78,
+        "excess": -2.19
       },
       {
         "date": "2026-12-14",
         "days": 8,
-        "ret": -4.57,
-        "bench": -3.16,
-        "excess": -1.42
+        "ret": -4.82,
+        "bench": -3.22,
+        "excess": -1.6
       },
       {
         "date": "2026-12-11",
         "days": 9,
-        "ret": -2.44,
-        "bench": -2.23,
-        "excess": -0.21
+        "ret": -3.03,
+        "bench": -2.29,
+        "excess": -0.75
       },
       {
         "date": "2026-12-10",
         "days": 10,
-        "ret": -4.94,
-        "bench": -1.68,
-        "excess": -3.25
+        "ret": -4.5,
+        "bench": -1.74,
+        "excess": -2.76
       },
       {
         "date": "2026-12-09",
         "days": 11,
-        "ret": -1.41,
-        "bench": -0.25,
-        "excess": -1.16
+        "ret": -1.58,
+        "bench": -0.3,
+        "excess": -1.28
       },
       {
         "date": "2026-12-08",
         "days": 12,
-        "ret": -2.86,
-        "bench": -1.37,
-        "excess": -1.49
+        "ret": -3.31,
+        "bench": -1.41,
+        "excess": -1.9
       },
       {
         "date": "2026-12-07",
         "days": 13,
-        "ret": 1.1,
-        "bench": 1.72,
-        "excess": -0.62
+        "ret": 1.27,
+        "bench": 1.69,
+        "excess": -0.42
       },
       {
         "date": "2026-12-04",
         "days": 14,
-        "ret": 1.13,
-        "bench": 1.14,
-        "excess": -0.02
+        "ret": 1.01,
+        "bench": 1.1,
+        "excess": -0.09
       },
       {
         "date": "2026-12-03",
         "days": 15,
-        "ret": -4.8,
-        "bench": -2.34,
-        "excess": -2.46
+        "ret": -4.35,
+        "bench": -2.38,
+        "excess": -1.97
       },
       {
         "date": "2026-12-02",
         "days": 16,
-        "ret": -4.29,
-        "bench": -1.63,
-        "excess": -2.65
+        "ret": -4.61,
+        "bench": -1.68,
+        "excess": -2.93
       },
       {
         "date": "2026-12-01",
         "days": 17,
-        "ret": -3.41,
-        "bench": -0.82,
-        "excess": -2.59
+        "ret": -3.5,
+        "bench": -0.86,
+        "excess": -2.64
       }
     ]
   },
   "potential_live": {
-    "updated": "2026-12-24 09:15:41",
+    "updated": "2026-12-24 09:20:41",
     "items": {
       "002178": {
         "zdf": 0.0,
@@ -973,8 +973,8 @@
         "flag": null
       },
       "000608": {
-        "zdf": 0.0,
-        "price": 4.32,
+        "zdf": 1.85,
+        "price": 4.4,
         "vx": null,
         "flag": null
       },
@@ -991,14 +991,14 @@
         "flag": null
       },
       "000757": {
-        "zdf": 0.0,
-        "price": 3.28,
+        "zdf": -0.91,
+        "price": 3.25,
         "vx": null,
         "flag": null
       },
       "603815": {
-        "zdf": 1.7,
-        "price": 3.58,
+        "zdf": 0.0,
+        "price": 3.52,
         "vx": null,
         "flag": null
       },
@@ -1021,8 +1021,8 @@
         "flag": null
       },
       "600792": {
-        "zdf": 1.24,
-        "price": 3.26,
+        "zdf": 0.0,
+        "price": 3.22,
         "vx": null,
         "flag": null
       },
@@ -1033,8 +1033,8 @@
         "flag": null
       },
       "002036": {
-        "zdf": -10.05,
-        "price": 3.58,
+        "zdf": -9.05,
+        "price": 3.62,
         "vx": null,
         "flag": null
       },
@@ -1045,8 +1045,8 @@
         "flag": null
       },
       "000790": {
-        "zdf": -0.91,
-        "price": 3.27,
+        "zdf": 0.61,
+        "price": 3.32,
         "vx": null,
         "flag": null
       },
@@ -1057,14 +1057,14 @@
         "flag": null
       },
       "000633": {
-        "zdf": 0.0,
-        "price": 4.12,
+        "zdf": 1.21,
+        "price": 4.17,
         "vx": null,
         "flag": null
       },
       "603818": {
-        "zdf": 4.26,
-        "price": 2.69,
+        "zdf": 0.0,
+        "price": 2.58,
         "vx": null,
         "flag": null
       },
@@ -1075,26 +1075,26 @@
         "flag": null
       },
       "600327": {
-        "zdf": -1.57,
-        "price": 3.75,
+        "zdf": -0.79,
+        "price": 3.78,
         "vx": null,
         "flag": null
       },
       "600824": {
-        "zdf": 0.62,
-        "price": 3.24,
+        "zdf": 0.31,
+        "price": 3.23,
         "vx": null,
         "flag": null
       },
       "002596": {
-        "zdf": 6.56,
-        "price": 2.6,
+        "zdf": -1.23,
+        "price": 2.41,
         "vx": null,
         "flag": null
       },
       "000753": {
-        "zdf": 0.0,
-        "price": 4.08,
+        "zdf": 0.49,
+        "price": 4.1,
         "vx": null,
         "flag": null
       },
@@ -1105,20 +1105,20 @@
         "flag": null
       },
       "002426": {
-        "zdf": 0.0,
-        "price": 1.83,
+        "zdf": 0.55,
+        "price": 1.84,
         "vx": null,
         "flag": null
       },
       "603616": {
-        "zdf": -4.99,
-        "price": 3.62,
+        "zdf": -3.41,
+        "price": 3.68,
         "vx": null,
         "flag": null
       },
       "002397": {
-        "zdf": 0.0,
-        "price": 2.64,
+        "zdf": -0.38,
+        "price": 2.63,
         "vx": null,
         "flag": null
       },
@@ -1129,8 +1129,8 @@
         "flag": null
       },
       "600159": {
-        "zdf": -0.51,
-        "price": 1.97,
+        "zdf": -1.01,
+        "price": 1.96,
         "vx": null,
         "flag": null
       },
@@ -1141,8 +1141,8 @@
         "flag": null
       },
       "002162": {
-        "zdf": -0.27,
-        "price": 3.64,
+        "zdf": 0.0,
+        "price": 3.65,
         "vx": null,
         "flag": null
       },
@@ -1165,14 +1165,8 @@
         "flag": null
       },
       "603168": {
-        "zdf": -1.39,
-        "price": 4.26,
-        "vx": null,
-        "flag": null
-      },
-      "603176": {
-        "zdf": 0.0,
-        "price": 4.32,
+        "zdf": -1.85,
+        "price": 4.24,
         "vx": null,
         "flag": null
       },
@@ -1189,38 +1183,38 @@
         "flag": null
       },
       "603116": {
-        "zdf": -1.27,
-        "price": 4.68,
+        "zdf": -0.84,
+        "price": 4.7,
         "vx": null,
         "flag": null
       },
       "000736": {
-        "zdf": -10.0,
-        "price": 3.69,
+        "zdf": -6.1,
+        "price": 3.85,
         "vx": null,
         "flag": null
       },
       "605001": {
-        "zdf": -10.04,
-        "price": 4.12,
+        "zdf": -0.66,
+        "price": 4.55,
         "vx": null,
         "flag": null
       },
       "000720": {
-        "zdf": 0.0,
-        "price": 2.78,
+        "zdf": -0.36,
+        "price": 2.77,
         "vx": null,
         "flag": null
       },
       "002421": {
-        "zdf": 0.0,
-        "price": 2.51,
+        "zdf": -0.8,
+        "price": 2.49,
         "vx": null,
         "flag": null
       },
       "603878": {
-        "zdf": -0.29,
-        "price": 3.44,
+        "zdf": -0.58,
+        "price": 3.43,
         "vx": null,
         "flag": null
       },
@@ -1231,8 +1225,8 @@
         "flag": null
       },
       "000816": {
-        "zdf": 1.16,
-        "price": 2.61,
+        "zdf": 0.78,
+        "price": 2.6,
         "vx": null,
         "flag": null
       },
@@ -1267,20 +1261,20 @@
         "flag": null
       },
       "600308": {
-        "zdf": 0.4,
-        "price": 2.54,
+        "zdf": -0.4,
+        "price": 2.52,
         "vx": null,
         "flag": null
       },
       "002141": {
-        "zdf": 0.26,
-        "price": 3.93,
+        "zdf": 0.51,
+        "price": 3.94,
         "vx": null,
         "flag": null
       },
       "600408": {
-        "zdf": 1.23,
-        "price": 3.3,
+        "zdf": -1.53,
+        "price": 3.21,
         "vx": null,
         "flag": null
       }
@@ -1298,15 +1292,15 @@
     "zb_count": 0,
     "zb_rate": null,
     "prev_zt_count": 32,
-    "prev_zt_avg_chg": 7.41,
+    "prev_zt_avg_chg": 6.08,
     "prev_zt_up_ratio": 84.4,
-    "prev_lianban_avg_chg": 10.0
+    "prev_lianban_avg_chg": 9.65
   },
   "health": {
-    "run_started": "09:15:01",
-    "compute_seconds": 41.5,
-    "prev_duration": 45.4,
-    "runs_ok_today": 3,
+    "run_started": "09:20:01",
+    "compute_seconds": 40.9,
+    "prev_duration": 44.8,
+    "runs_ok_today": 4,
     "runs_fail_today": 0,
     "last_error": null,
     "amount_source": "换手率×流通市值推算",
