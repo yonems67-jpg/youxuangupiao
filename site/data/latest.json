@@ -1,108 +1,34 @@
 {
-  "update_date": "2026-12-24 09:05:49",
+  "update_date": "2026-12-24 09:10:13",
   "market": {
-    "market_score": 13.3,
+    "market_score": 28.0,
     "market_status": "弱势",
     "suggested_position": "1~2成或观望",
-    "up_count": 717,
-    "down_count": 4815,
-    "limit_up_count": 40,
-    "limit_down_count": 49,
-    "total_count": 5584
+    "up_count": 467,
+    "down_count": 2921,
+    "limit_up_count": 25,
+    "limit_down_count": 21,
+    "total_count": 5582
   },
   "fallback_status": {
     "used_tier": 2,
     "tier_name": "极度缩量防御模式",
     "target_count": 4,
-    "actual_count": 4,
-    "fallback_note": "市场状态「弱势」目标选出 4 只,经 Tier2(极度缩量防御模式) 筛选后实际选出 4 只。 已触发降级,当前盘面偏冷/缩量。"
+    "actual_count": 1,
+    "fallback_note": "市场状态「弱势」目标选出 4 只,经 Tier2(极度缩量防御模式) 筛选后实际选出 1 只。 已触发降级,当前盘面偏冷/缩量。 入选≤3只,单票仓位已压缩至5.0%上限。"
   },
   "risk": {
-    "top_industry": "食品饮料",
-    "top_industry_share": 0.25,
-    "industry_concentration_warning": false,
+    "top_industry": "其他家居用品",
+    "top_industry_share": 1.0,
+    "industry_concentration_warning": true,
     "market_risk_warning": true,
     "suggest_reduce_position": true,
     "notes": [
+      "入选股票中「其他家居用品」占比达 100%,行业集中度偏高",
       "当前市场宽度偏弱(下跌家数明显多于上涨家数)"
     ]
   },
   "stocks": [
-    {
-      "代码": "sh603719",
-      "名称": "良品铺子",
-      "最新价": 10.73,
-      "涨跌幅": 5.92,
-      "换手率": 13.98,
-      "预估全天换手率": 13.98,
-      "量比": 9.4,
-      "振幅": 5.92,
-      "行业": "食品饮料",
-      "行业相对强度": 7.8094,
-      "成交额": 605830000.0,
-      "当前成交额": 605830000.0,
-      "流通市值": 42.7,
-      "ma_aligned": true,
-      "volume_spike": true,
-      "breakout": true,
-      "距20日新高比例": 1.0,
-      "距60日高点回撤": -0.03680430879712748,
-      "连跌天数": 0,
-      "score": 92.5,
-      "建议仓位": 0.0,
-      "操作建议": "重点关注",
-      "超跌弱势": false
-    },
-    {
-      "代码": "sz002471",
-      "名称": "中超控股",
-      "最新价": 4.38,
-      "涨跌幅": 3.79,
-      "换手率": 13.64,
-      "预估全天换手率": 13.64,
-      "量比": 4.2,
-      "振幅": 7.35,
-      "行业": "电力设备",
-      "行业相对强度": 6.202217194570136,
-      "成交额": 837290000.0,
-      "当前成交额": 837290000.0,
-      "流通市值": 59.54,
-      "ma_aligned": true,
-      "volume_spike": true,
-      "breakout": true,
-      "距20日新高比例": 1.0,
-      "距60日高点回撤": -0.23826086956521741,
-      "连跌天数": 1,
-      "score": 72.8,
-      "建议仓位": 0.0,
-      "操作建议": "观察",
-      "超跌弱势": false
-    },
-    {
-      "代码": "sz000908",
-      "名称": "石药景峰",
-      "最新价": 5.15,
-      "涨跌幅": 4.25,
-      "换手率": 8.18,
-      "预估全天换手率": 8.18,
-      "量比": 7.25,
-      "振幅": 7.49,
-      "行业": "化学制药",
-      "行业相对强度": 5.957387387387388,
-      "成交额": 375840000.0,
-      "当前成交额": 375840000.0,
-      "流通市值": 45.31,
-      "ma_aligned": true,
-      "volume_spike": true,
-      "breakout": true,
-      "距20日新高比例": 1.0,
-      "距60日高点回撤": -0.17069243156199676,
-      "连跌天数": 0,
-      "score": 54.3,
-      "建议仓位": 0.0,
-      "操作建议": "谨慎",
-      "超跌弱势": false
-    },
     {
       "代码": "sz001211",
       "名称": "双枪科技",
@@ -113,7 +39,7 @@
       "量比": 2.05,
       "振幅": 7.27,
       "行业": "其他家居用品",
-      "行业相对强度": 3.614,
+      "行业相对强度": 3.2832,
       "成交额": 263520000.0,
       "当前成交额": 263520000.0,
       "流通市值": 27.63,
@@ -123,9 +49,9 @@
       "距20日新高比例": 1.0,
       "距60日高点回撤": -0.08500772797527045,
       "连跌天数": 0,
-      "score": 38.2,
+      "score": 62.5,
       "建议仓位": 0.0,
-      "操作建议": "谨慎",
+      "操作建议": "重点关注",
       "超跌弱势": false
     }
   ],
@@ -138,11 +64,12 @@
       "hits": 2,
       "max_price": 10.73,
       "last_time": "09:05",
-      "in_list": true,
+      "in_list": false,
       "tag": "重点关注",
       "cur_price": 10.73,
       "chg_since_first": 0.0,
-      "max_since_first": 0.0
+      "max_since_first": 0.0,
+      "left_time": "09:10"
     },
     {
       "code": "sz000908",
@@ -152,22 +79,23 @@
       "hits": 2,
       "max_price": 5.15,
       "last_time": "09:05",
-      "in_list": true,
+      "in_list": false,
       "tag": "谨慎",
       "cur_price": 5.15,
       "chg_since_first": 0.0,
-      "max_since_first": 0.0
+      "max_since_first": 0.0,
+      "left_time": "09:10"
     },
     {
       "code": "sz001211",
       "name": "双枪科技",
       "first_time": "09:00",
       "first_price": 29.6,
-      "hits": 2,
+      "hits": 3,
       "max_price": 29.6,
-      "last_time": "09:05",
+      "last_time": "09:10",
       "in_list": true,
-      "tag": "谨慎",
+      "tag": "重点关注",
       "cur_price": 29.6,
       "chg_since_first": 0.0,
       "max_since_first": 0.0
@@ -180,11 +108,12 @@
       "hits": 2,
       "max_price": 4.38,
       "last_time": "09:05",
-      "in_list": true,
+      "in_list": false,
       "tag": "观察",
       "cur_price": 4.38,
       "chg_since_first": 0.0,
-      "max_since_first": 0.0
+      "max_since_first": 0.0,
+      "left_time": "09:10"
     }
   ],
   "sectors": {
@@ -250,7 +179,7 @@
   },
   "lowamt": {
     "ok": true,
-    "updated": "2026-12-24 09:06:18",
+    "updated": "2026-12-24 09:10:42",
     "hold_days": 20,
     "k": 5,
     "calendar": "sina",
@@ -460,7 +389,7 @@
   },
   "obspool": {
     "ok": true,
-    "updated": "2026-12-24 09:06:18",
+    "updated": "2026-12-24 09:10:42",
     "min_amt": 50000000.0,
     "as_of": "2026-12-21",
     "pool": 1718,
@@ -1063,322 +992,322 @@
     ]
   },
   "potential_live": {
-    "updated": "2026-12-24 09:06:18",
+    "updated": "2026-12-24 09:10:42",
     "items": {
       "002178": {
-        "zdf": -3.13,
+        "zdf": 0.0,
         "price": 4.02,
         "vx": null,
         "flag": null
       },
       "000608": {
-        "zdf": -3.57,
+        "zdf": 0.0,
         "price": 4.32,
         "vx": null,
         "flag": null
       },
       "002172": {
-        "zdf": -3.0,
+        "zdf": 0.0,
         "price": 4.85,
         "vx": null,
         "flag": null
       },
       "600556": {
-        "zdf": -3.0,
+        "zdf": 0.0,
         "price": 3.88,
         "vx": null,
         "flag": null
       },
       "000757": {
-        "zdf": -3.81,
+        "zdf": 0.0,
         "price": 3.28,
         "vx": null,
         "flag": null
       },
       "603815": {
-        "zdf": -3.83,
+        "zdf": 0.0,
         "price": 3.52,
         "vx": null,
         "flag": null
       },
       "600819": {
-        "zdf": -3.24,
+        "zdf": 0.0,
         "price": 4.18,
         "vx": null,
         "flag": null
       },
       "600831": {
-        "zdf": -4.8,
+        "zdf": 0.0,
         "price": 2.38,
         "vx": null,
         "flag": null
       },
       "002390": {
-        "zdf": -1.45,
+        "zdf": 0.0,
         "price": 2.71,
         "vx": null,
         "flag": null
       },
       "600792": {
-        "zdf": -3.01,
+        "zdf": 0.0,
         "price": 3.22,
         "vx": null,
         "flag": null
       },
       "002567": {
-        "zdf": -1.24,
+        "zdf": 0.0,
         "price": 3.97,
         "vx": null,
         "flag": null
       },
       "002036": {
-        "zdf": -9.95,
+        "zdf": 0.0,
         "price": 3.98,
         "vx": null,
         "flag": null
       },
       "600121": {
-        "zdf": -3.07,
+        "zdf": 0.0,
         "price": 4.1,
         "vx": null,
         "flag": null
       },
       "000790": {
-        "zdf": -1.49,
+        "zdf": 0.0,
         "price": 3.3,
         "vx": null,
         "flag": null
       },
       "002682": {
-        "zdf": -5.37,
+        "zdf": 0.0,
         "price": 3.88,
         "vx": null,
         "flag": null
       },
       "000633": {
-        "zdf": -3.06,
+        "zdf": 0.0,
         "price": 4.12,
         "vx": null,
         "flag": null
       },
       "603818": {
-        "zdf": -3.37,
+        "zdf": 0.0,
         "price": 2.58,
         "vx": null,
         "flag": null
       },
       "600322": {
-        "zdf": -2.33,
+        "zdf": 0.0,
         "price": 2.1,
         "vx": null,
         "flag": null
       },
       "600327": {
-        "zdf": -2.06,
+        "zdf": 0.0,
         "price": 3.81,
         "vx": null,
         "flag": null
       },
       "600824": {
-        "zdf": -2.72,
+        "zdf": 0.0,
         "price": 3.22,
         "vx": null,
         "flag": null
       },
       "002596": {
-        "zdf": -6.15,
+        "zdf": 0.0,
         "price": 2.44,
         "vx": null,
         "flag": null
       },
       "000753": {
-        "zdf": 0.49,
+        "zdf": 0.0,
         "price": 4.08,
         "vx": null,
         "flag": null
       },
       "000545": {
-        "zdf": -3.96,
+        "zdf": 0.0,
         "price": 1.94,
         "vx": null,
         "flag": null
       },
       "002426": {
-        "zdf": -5.18,
+        "zdf": 0.0,
         "price": 1.83,
         "vx": null,
         "flag": null
       },
       "603616": {
-        "zdf": -3.79,
+        "zdf": 0.0,
         "price": 3.81,
         "vx": null,
         "flag": null
       },
       "002397": {
-        "zdf": -3.3,
+        "zdf": 0.0,
         "price": 2.64,
         "vx": null,
         "flag": null
       },
       "603188": {
-        "zdf": -3.49,
+        "zdf": 0.0,
         "price": 3.6,
         "vx": null,
         "flag": null
       },
       "600159": {
-        "zdf": -4.35,
+        "zdf": 0.0,
         "price": 1.98,
         "vx": null,
         "flag": null
       },
       "000573": {
-        "zdf": 9.93,
+        "zdf": 0.0,
         "price": 6.75,
         "vx": null,
         "flag": null
       },
       "002162": {
-        "zdf": -2.14,
+        "zdf": 0.0,
         "price": 3.65,
         "vx": null,
         "flag": null
       },
       "603117": {
-        "zdf": -3.29,
+        "zdf": 0.0,
         "price": 2.94,
         "vx": null,
         "flag": null
       },
       "000567": {
-        "zdf": -4.61,
+        "zdf": 0.0,
         "price": 3.93,
         "vx": null,
         "flag": null
       },
       "603879": {
-        "zdf": -4.27,
+        "zdf": 0.0,
         "price": 3.81,
         "vx": null,
         "flag": null
       },
       "603168": {
-        "zdf": -2.92,
+        "zdf": 0.0,
         "price": 4.32,
         "vx": null,
         "flag": null
       },
       "603176": {
-        "zdf": -3.57,
+        "zdf": 0.0,
         "price": 4.32,
         "vx": null,
         "flag": null
       },
       "603023": {
-        "zdf": -3.79,
+        "zdf": 0.0,
         "price": 2.79,
         "vx": null,
         "flag": null
       },
       "000572": {
-        "zdf": -9.86,
+        "zdf": 0.0,
         "price": 3.2,
         "vx": null,
         "flag": null
       },
       "603116": {
-        "zdf": -5.39,
+        "zdf": 0.0,
         "price": 4.74,
         "vx": null,
         "flag": null
       },
       "000736": {
-        "zdf": -6.39,
+        "zdf": 0.0,
         "price": 4.1,
         "vx": null,
         "flag": null
       },
       "605001": {
-        "zdf": -3.78,
+        "zdf": 0.0,
         "price": 4.58,
         "vx": null,
         "flag": null
       },
       "000720": {
-        "zdf": -2.8,
+        "zdf": 0.0,
         "price": 2.78,
         "vx": null,
         "flag": null
       },
       "002421": {
-        "zdf": -2.71,
+        "zdf": 0.0,
         "price": 2.51,
         "vx": null,
         "flag": null
       },
       "603878": {
-        "zdf": -3.9,
+        "zdf": 0.0,
         "price": 3.45,
         "vx": null,
         "flag": null
       },
       "000802": {
-        "zdf": -2.48,
+        "zdf": 0.0,
         "price": 3.15,
         "vx": null,
         "flag": null
       },
       "000816": {
-        "zdf": -1.9,
+        "zdf": 0.0,
         "price": 2.58,
         "vx": null,
         "flag": null
       },
       "002775": {
-        "zdf": -5.17,
+        "zdf": 0.0,
         "price": 2.2,
         "vx": null,
         "flag": null
       },
       "601700": {
-        "zdf": -2.07,
+        "zdf": 0.0,
         "price": 4.72,
         "vx": null,
         "flag": null
       },
       "603113": {
-        "zdf": -2.52,
+        "zdf": 0.0,
         "price": 3.87,
         "vx": null,
         "flag": null
       },
       "000889": {
-        "zdf": -2.13,
+        "zdf": 0.0,
         "price": 3.22,
         "vx": null,
         "flag": null
       },
       "000809": {
-        "zdf": -1.5,
+        "zdf": 0.0,
         "price": 2.63,
         "vx": null,
         "flag": null
       },
       "600308": {
-        "zdf": -1.56,
+        "zdf": 0.0,
         "price": 2.53,
         "vx": null,
         "flag": null
       },
       "002141": {
-        "zdf": -2.73,
+        "zdf": 0.0,
         "price": 3.92,
         "vx": null,
         "flag": null
       },
       "600408": {
-        "zdf": -6.86,
+        "zdf": 0.0,
         "price": 3.26,
         "vx": null,
         "flag": null
@@ -1402,10 +1331,10 @@
     "prev_lianban_avg_chg": 0.0
   },
   "health": {
-    "run_started": "09:05:01",
-    "compute_seconds": 78.4,
-    "prev_duration": 85.2,
-    "runs_ok_today": 1,
+    "run_started": "09:10:01",
+    "compute_seconds": 42.7,
+    "prev_duration": 81.3,
+    "runs_ok_today": 2,
     "runs_fail_today": 0,
     "last_error": null,
     "amount_source": "turnover 字段(与推算值比值 1.01)",
